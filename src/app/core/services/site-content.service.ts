@@ -32,7 +32,8 @@ export class SiteContentService {
       return;
     }
 
-    fetch('/data/site-content.json', { cache: 'no-cache' })
+    const dataUrl = new URL('data/site-content.json', this.document.baseURI).toString();
+    fetch(dataUrl, { cache: 'no-cache' })
       .then((response) => (response.ok ? response.json() : null))
       .then((json: SiteContent | null) => {
         if (json?.brand?.name && Array.isArray(json.varieties)) {
