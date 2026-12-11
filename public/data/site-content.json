@@ -1,0 +1,729 @@
+{
+  "brand": {
+    "name": "Sunrise Mango Estates",
+    "shortTitle": "SUNRISE",
+    "shortSubtitle": "MANGO ESTATES",
+    "sealMotto": "GROWN WITH CARE · HARVESTED WITH LOVE",
+    "tagline": "From Our Orchards to Your Home.",
+    "subTagline": "Freshness rooted in nature. Sweetness grown with care.",
+    "established": "2008",
+    "locationShort": "Lakshmipuram, Chittoor, Andhra Pradesh",
+    "demoDisclaimer": "Fictional agricultural brand & demonstration data for Sunrise Mango Estates.",
+    "palette": {
+      "forestGreen": "#174B2B",
+      "leafGreen": "#6D963F",
+      "mangoGold": "#F4C542",
+      "cream": "#FFF5DF"
+    }
+  },
+  "navigation": {
+    "items": [
+      { "label": "Home", "path": "/", "exact": true },
+      { "label": "About Us", "path": "/about" },
+      { "label": "Our Mangoes", "path": "/mangoes" },
+      { "label": "Our Orchards", "path": "/orchards" },
+      { "label": "Farming Practices", "path": "/farming-practices" },
+      { "label": "Bulk Orders", "path": "/bulk-orders" },
+      { "label": "Contact Us", "path": "/contact" }
+    ],
+    "primaryCtaLabel": "Bulk Enquiry",
+    "primaryCtaPath": "/bulk-orders",
+    "whatsappCtaLabel": "WhatsApp"
+  },
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "openMenuLabel": "Open navigation menu",
+    "closeMenuLabel": "Close navigation menu",
+    "exploreMangoes": "Explore Our Mangoes",
+    "enquireOnWhatsapp": "Enquire on WhatsApp",
+    "requestBulkQuote": "Request Bulk Quote",
+    "readStory": "Read Our Farm Story",
+    "perKg": "/kg",
+    "boxSuffix": "5 kg farm box",
+    "allFilter": "All",
+    "viewPhoto": "Inspect Photograph",
+    "closeModal": "Close",
+    "playVideo": "Watch Orchard Film",
+    "demoPricesNote": "All prices are fictional demo prices, not actual market quotations.",
+    "demoContactsNote": "These are placeholders, not actual business contacts.",
+    "demoBrandBadge": "Demo Brand Showcase · Fictional Data",
+    "submittedBadge": "Saved to Demo Enquiry Board",
+    "backToHome": "Back to Home"
+  },
+  "stats": [
+    {
+      "id": "acres",
+      "target": 45,
+      "suffix": "+",
+      "label": "Acres of farmland",
+      "detail": "Fertile red-loam groves in Chittoor"
+    },
+    {
+      "id": "trees",
+      "target": 3200,
+      "suffix": "+",
+      "label": "Mango trees",
+      "detail": "Mature grafted & heirloom trees"
+    },
+    {
+      "id": "varieties",
+      "target": 4,
+      "suffix": "",
+      "label": "Mango varieties",
+      "detail": "Banganapalli, Himayat, Alphonso & Neelam"
+    },
+    {
+      "id": "experience",
+      "target": 18,
+      "suffix": "",
+      "label": "Years of experience",
+      "detail": "Family stewardship since 2008"
+    }
+  ],
+  "varieties": [
+    {
+      "id": "banganapalli",
+      "name": "Banganapalli (Safeda)",
+      "pricePerKg": 120,
+      "currency": "₹",
+      "unit": "kg",
+      "boxWeightKg": 5,
+      "shortDescription": "Sweet, juicy and fibreless. Available in 5 kg boxes.",
+      "tastingNotes": "Honeyed golden sweetness with smooth, melt-in-the-mouth fibreless flesh — prized across Andhra households for fresh slicing, desserts, and family gift boxes.",
+      "harvestWindow": "April – May",
+      "originNote": "Lakshmipuram sun-washed sandy loam",
+      "badge": "Orchard Favourite",
+      "tags": ["Fibreless", "Early-Mid Season", "5 kg Boxes"],
+      "image": "images/mango-banganapalli.jpg",
+      "imageAlt": "Golden-yellow Banganapalli (Safeda) mangoes with fresh mango leaves and sliced fibreless flesh in a cane tray",
+      "referenceUrl": "https://images.openai.com/static-rsc-4/Nz2nW7XHb8bQ4jjWV4RqDiyxy7BW8R6bVgGwuyvmcgY4egrICzeQBbR-_9FFWpe1xJJ5k3fzsjsIQOHQvWL5Fd6hhBOMpV23AguorVDNbzf-g9iJwmhwD4xwgINYmcSCfV8hKb1D4BzlGesDyP1XoQyF3fLuCUPDSP43F2JwClc?purpose=inline"
+    },
+    {
+      "id": "himayat",
+      "name": "Himayat (Imam Pasand)",
+      "pricePerKg": 220,
+      "currency": "₹",
+      "unit": "kg",
+      "boxWeightKg": 5,
+      "shortDescription": "Premium aromatic mango with rich flavour.",
+      "tastingNotes": "Large, regal South Indian heirloom prized for its thin skin, dense custard-like pulp, and complex floral-citrus aroma that lingers on the palate.",
+      "harvestWindow": "May – June",
+      "originNote": "Low-yield heirloom orchard blocks",
+      "badge": "Heirloom Reserve",
+      "tags": ["Aromatic", "Heirloom", "5 kg Boxes"],
+      "image": "images/mango-himayat.jpg",
+      "imageAlt": "Plump Himayat (Imam Pasand) mangoes with golden-green blush and saffron-gold sliced half on forest green ceramic platter",
+      "referenceUrl": "https://images.openai.com/static-rsc-4/gKegnAPI0u_nPBBQFFakO1lmjSoOQ-YOj7viNVm4AD4CwWFJxOYQwpui_gzX4GmkvOAVt72pFyPktYudLk-qx-mHJxbIJcHCGQ0trpSW25lPS5m7FkUN4879o3l3bhof6hI29BEe4Uz_tOXyaeD4IpnY033dsn1MOB6ENlLvxx0?purpose=inline"
+    },
+    {
+      "id": "alphonso",
+      "name": "Alphonso",
+      "pricePerKg": 250,
+      "currency": "₹",
+      "unit": "kg",
+      "boxWeightKg": 5,
+      "shortDescription": "Rich aroma, smooth texture and premium taste.",
+      "tastingNotes": "Vibrant saffron-orange flesh with unmistakable tropical fragrance, velvety texture, and balanced sweetness ripened gently in dry paddy straw.",
+      "harvestWindow": "April – May",
+      "originNote": "Sun-drenched eastern orchard slopes",
+      "badge": "Signature Gold",
+      "tags": ["Aromatic", "Early-Mid Season", "5 kg Boxes"],
+      "image": "images/mango-alphonso.jpg",
+      "imageAlt": "Saffron-gold Alphonso mangoes cushioned in golden paddy hay inside a slatted wooden orchard crate",
+      "referenceUrl": "https://images.openai.com/static-rsc-4/sEKfve4fpAb1yBA126omBmCOVSwpnr-xOrafQfM2TFr8kChD_ZXFba2SGhRk7Mcf3FudGCJF5GizkStMoju2rNV3lAsVtHf4OnNLJb4PRK9SE03eiHSqyWKl66sR6EYEzWoC41tLbjGzx1pn1I_aZ64D1C8lgV1pX2XfDqBFx6g?purpose=inline"
+    },
+    {
+      "id": "neelam",
+      "name": "Neelam",
+      "pricePerKg": 100,
+      "currency": "₹",
+      "unit": "kg",
+      "boxWeightKg": 5,
+      "shortDescription": "Sweet late-season variety with distinctive flavour.",
+      "tastingNotes": "Bright amber-gold flesh and lively honey-floral notes that carry the joy of summer harvest through June for homes, hotels, and artisanal kitchens.",
+      "harvestWindow": "May – June",
+      "originNote": "Shaded southern mature orchard rows",
+      "badge": "Late-Season Classic",
+      "tags": ["Late Season", "Distinctive Flavour", "5 kg Boxes"],
+      "image": "images/mango-neelam.jpg",
+      "imageAlt": "Vibrant golden-amber Neelam mangoes arranged in a handwoven bamboo basket lined with glossy green mango leaves",
+      "referenceUrl": "https://images.openai.com/static-rsc-4/ZIDv8hRyQ0Kr0niFsSrwNQHVIDRl_--pfrXD3fAL6OPZicLkhSGXVym1OlkP26cBu6v3O3YcwAnTv93PkxCCYTtBrMobAwQqdc33bncYeAroFg_VA4BH3nIYeN-3whAfoEqdNBngaoAMgJcOQ-0G573ma01o8y0mCSNtFMZhF3U?purpose=inline"
+    }
+  ],
+  "home": {
+    "metaTitle": "Sunrise Mango Estates | From Our Orchards to Your Home",
+    "metaDescription": "Experience handpicked Banganapalli, Himayat, Alphonso, and Neelam mangoes cultivated across 45 acres in Lakshmipuram, Chittoor, Andhra Pradesh.",
+    "hero": {
+      "eyebrow": "Lakshmipuram, Chittoor, Andhra Pradesh · Est. 2008",
+      "heading": "Experience the Taste of Nature.",
+      "subheading": "Discover handpicked mangoes grown in our orchards in the heart of Andhra Pradesh. Carefully harvested and delivered with freshness and quality in mind.",
+      "primaryCta": "Explore Our Mangoes",
+      "secondaryCta": "Enquire on WhatsApp",
+      "image": "images/hero-orchard.jpg",
+      "imageAlt": "Warm morning sunrise across Sunrise Mango Estates orchard in Chittoor with wooden crates of freshly picked mangoes",
+      "floatingBadgeTitle": "April – June Harvest",
+      "floatingBadgeSubtitle": "Carbide-Free · Traditional Orchard Care",
+      "whatsappGreeting": "Hello Sunrise Mango Estates! I would like to enquire about fresh mangoes from your Chittoor orchards."
+    },
+    "statsHeading": "Rooted in 45 Acres of Living Orchard",
+    "statsSubheading": "Eighteen years of patient tree care, traditional harvesting, and direct-from-orchard freshness.",
+    "aboutPreview": {
+      "eyebrow": "About Our Farm",
+      "heading": "A Family Orchard Dedicated to Pure Chittoor Sweetness",
+      "description": "Sunrise Mango Estates is a family-owned mango farm established in 2008. Located in the fertile agricultural region of Andhra Pradesh, our orchards are dedicated to cultivating delicious mango varieties with care and traditional farming knowledge.",
+      "ctaLabel": "Explore Farm Profile & Story",
+      "image": "images/orchard-harvest.jpg",
+      "imageAlt": "Orchard harvesters gently picking ripe mangoes with bamboo poles and net baskets in warm Andhra Pradesh morning sunlight",
+      "highlights": [
+        {
+          "title": "Handpicked at True Maturity",
+          "description": "Picked individually at dawn with traditional bamboo net poles to prevent bruising and preserve stem sap."
+        },
+        {
+          "title": "Natural Paddy-Straw Ripening",
+          "description": "Zero calcium carbide or chemical accelerators — our fruit develops deep aroma slowly in golden hay."
+        },
+        {
+          "title": "Retail Boxes & Wholesale Loads",
+          "description": "Carefully graded 5 kg family boxes alongside bulk orchard dispatches for supermarkets and fruit traders."
+        }
+      ]
+    },
+    "featuredMangoes": {
+      "eyebrow": "Seasonal Harvest Catalogue",
+      "heading": "Four Signature Mango Varieties",
+      "subheading": "From silky fibreless Banganapalli to regal Himayat and saffron-rich Alphonso, harvested fresh from April to June.",
+      "viewAllLabel": "View Full Catalogue & Box Estimator"
+    },
+    "practicesTeaser": {
+      "eyebrow": "Traditional Orchard Management",
+      "heading": "Grown With Care. Harvested With Love.",
+      "description": "Every stage across our 3,200 mango trees follows patient seasonal rhythms — organic mulching, rainwater conservation, blossom stewardship, and morning hand-sorting.",
+      "image": "images/orchard-packing.jpg",
+      "imageAlt": "Farm packing shed with graded golden mangoes gently cushioned in natural hay inside ventilated 5 kg boxes",
+      "points": [
+        "Orchard-floor composting & natural canopy pruning after monsoon",
+        "Zero artificial calcium carbide — 100% paddy-straw ripening",
+        "Ventilated 5 kg & wholesale crates packed fresh within hours of picking"
+      ],
+      "ctaPrimary": "Explore Farming Practices",
+      "ctaSecondary": "Tour Our Orchards"
+    },
+    "bulkBanner": {
+      "eyebrow": "Retail Boxes & Wholesale Supply",
+      "heading": "Supplying Families, Grocers & Traders Across South India",
+      "description": "Whether you need 5 kg gift boxes for home or 1,000 kg seasonal supermarket consignments, submit an enquiry or message our orchard desk directly.",
+      "ctaPrimary": "Request Bulk Quote",
+      "ctaSecondary": "Contact Orchard Desk"
+    }
+  },
+  "about": {
+    "metaTitle": "About Us | Sunrise Mango Estates",
+    "metaDescription": "Learn the story of Sunrise Mango Estates, established in 2008 across 45 acres and 3,200 mango trees in Lakshmipuram, Chittoor, Andhra Pradesh.",
+    "eyebrow": "Established 2008 · Chittoor District",
+    "heading": "From Our Orchards to Your Home.",
+    "lead": "Sunrise Mango Estates is a family-owned mango farm established in 2008. Located in the fertile agricultural region of Andhra Pradesh, our orchards are dedicated to cultivating delicious mango varieties with care and traditional farming knowledge.",
+    "storyHeading": "Eighteen Summers of Patient Orchard Craft",
+    "storyParagraphs": [
+      "Nestled in the sun-blessed belt of Lakshmipuram in Chittoor, Andhra Pradesh, Sunrise Mango Estates began in 2008 as a modest family grove guided by one enduring belief: great mangoes cannot be rushed.",
+      "Across 45 acres of mineral-rich red loam and gentle orchard slopes, we nurture 3,200 mango trees spanning four beloved Indian cultivars — Banganapalli (Safeda), Himayat (Imam Pasand), Alphonso, and Neelam.",
+      "By combining time-honoured orchard practices — seasonal soil enrichment, careful hand-pruning, bamboo-net harvesting, and carbide-free hay ripening — we deliver fruit that carries the authentic fragrance of a Chittoor summer morning."
+    ],
+    "storyImage": "images/orchard-blossom.jpg",
+    "storyImageAlt": "Close-up of healthy mango blossoms and young green mangoes growing under morning sunlight in our orchard",
+    "profileHeading": "Farm Profile",
+    "profileSubheading": "Key agricultural specifications and seasonal harvest profile of Sunrise Mango Estates.",
+    "profileDisclaimer": "All information above is invented for demonstration.",
+    "farmProfile": [
+      { "label": "Business name", "value": "Sunrise Mango Estates" },
+      { "label": "Established", "value": "2008" },
+      { "label": "Farm location", "value": "Lakshmipuram, Chittoor, Andhra Pradesh" },
+      { "label": "Total area", "value": "45 acres" },
+      { "label": "Plantation", "value": "3,200 mango trees" },
+      { "label": "Business type", "value": "Mango cultivation and sales" },
+      { "label": "Harvest season", "value": "April – June" },
+      { "label": "Target market", "value": "Retail and wholesale" },
+      { "label": "Farming", "value": "Traditional orchard management" },
+      { "label": "Brand positioning", "value": "Premium farm-fresh mangoes" }
+    ],
+    "milestonesHeading": "Orchard Milestones",
+    "milestones": [
+      {
+        "year": "2008",
+        "title": "First Saplings in Lakshmipuram",
+        "description": "Planted our foundational Banganapalli and Neelam blocks on 18 acres of ancestral Chittoor farmland."
+      },
+      {
+        "year": "2013",
+        "title": "Heirloom Expansion & Micro-Irrigation",
+        "description": "Expanded to 45 acres and introduced Himayat (Imam Pasand) and Alphonso blocks alongside rainwater bunds."
+      },
+      {
+        "year": "2019",
+        "title": "3,200 Mature Trees & Farm Packing House",
+        "description": "Built our shaded natural-straw ripening and ventilated box-grading shed for direct family and supermarket dispatches."
+      },
+      {
+        "year": "2026",
+        "title": "Direct Farm-to-Home & Wholesale Portal",
+        "description": "Connecting families, festive gifting, and retail supermarket partners directly with Chittoor orchard harvests."
+      }
+    ],
+    "pillarsHeading": "What Guides Every Harvest",
+    "pillars": [
+      {
+        "title": "Zero Chemical Ripening",
+        "description": "Every batch is picked at natural physiological maturity and ripened slowly in clean, dry paddy straw."
+      },
+      {
+        "title": "Chittoor Terroir",
+        "description": "Warm days, cool plateau nights, and mineral red loam create concentrated natural sugars and lasting aroma."
+      },
+      {
+        "title": "Transparent Retail & Bulk Supply",
+        "description": "Consistent sizing and honest grading whether dispatching a single 5 kg family crate or a 1,000 kg supermarket order."
+      }
+    ]
+  },
+  "mangoes": {
+    "metaTitle": "Our Mangoes | Sunrise Mango Estates",
+    "metaDescription": "Browse demo pricing and seasonal tasting notes for Banganapalli (Safeda), Himayat (Imam Pasand), Alphonso, and Neelam mangoes.",
+    "eyebrow": "April – June Harvest Catalogue",
+    "heading": "Handpicked Mango Varieties",
+    "lead": "Freshness rooted in nature. Sweetness grown with care. Explore our four signature Chittoor cultivars available in 5 kg boxes and wholesale loads.",
+    "filters": ["All", "Fibreless", "Aromatic", "Early-Mid Season", "Late Season"],
+    "calculator": {
+      "heading": "Quick Box & Price Estimator",
+      "subheading": "Plan a family box or wholesale estimate and jump straight into your bulk order or WhatsApp message.",
+      "varietyLabel": "Select Mango Variety",
+      "quantityLabel": "Quantity (kg)",
+      "presetBoxes": [5, 10, 20, 50, 100],
+      "estimatedTotalLabel": "Estimated Demo Total",
+      "proceedToBulkLabel": "Use in Bulk Enquiry Form",
+      "whatsappOrderLabel": "Order This via WhatsApp"
+    },
+    "varietyLabels": {
+      "harvestWindow": "Harvest Window",
+      "packOption": "Standard Pack",
+      "origin": "Orchard Block",
+      "enquireVariety": "Enquire on WhatsApp",
+      "bulkOrderVariety": "Request Bulk Quote"
+    }
+  },
+  "orchards": {
+    "metaTitle": "Our Orchards | Sunrise Mango Estates",
+    "metaDescription": "Tour Sunrise Mango Estates in Lakshmipuram, Chittoor through curated farm photographs and orchard harvest reels.",
+    "eyebrow": "45 Acres in Lakshmipuram, Chittoor",
+    "heading": "Inside Sunrise Mango Estates",
+    "lead": "Walk beneath our 3,200 mango trees — from golden morning blossoms and traditional bamboo-net picking to natural paddy-hay packing.",
+    "photosHeading": "Orchard Photography Gallery",
+    "photosSubheading": "Filter scenes from across our groves, seasonal picking, packing shed, and harvest varieties.",
+    "categories": ["All", "Orchards", "Harvest", "Packing", "Varieties"],
+    "photos": [
+      {
+        "id": "photo-hero",
+        "title": "Dawn Over the Eastern Mango Block",
+        "category": "Orchards",
+        "caption": "First golden light sweeping across mature trees laden with early-summer fruit.",
+        "locationNote": "Block A · Lakshmipuram Ridge",
+        "image": "images/hero-orchard.jpg",
+        "imageAlt": "Sunrise light across mango orchard trees with wooden crates of mangoes"
+      },
+      {
+        "id": "photo-harvest",
+        "title": "Traditional Bamboo-Net Harvesting",
+        "category": "Harvest",
+        "caption": "Experienced pickers gently lift fruit with long cloth-net poles so mangoes never drop to the earth.",
+        "locationNote": "Block B · Banganapalli Grove",
+        "image": "images/orchard-harvest.jpg",
+        "imageAlt": "Farmers harvesting mangoes with traditional bamboo pole and net basket in sunny orchard"
+      },
+      {
+        "id": "photo-packing",
+        "title": "Ventilated 5 kg Box & Straw Cushioning",
+        "category": "Packing",
+        "caption": "Hand-graded mangoes nestled carefully into natural paddy hay inside breathable corrugated boxes.",
+        "locationNote": "Central Farm Packing House",
+        "image": "images/orchard-packing.jpg",
+        "imageAlt": "Worker packing golden mangoes in hay-lined ventilated boxes in open-air packing shed"
+      },
+      {
+        "id": "photo-blossom",
+        "title": "Winter Panicles & Young Fruit Set",
+        "category": "Orchards",
+        "caption": "Fragrant January blossoms transitioning into vigorous young fruit clusters under morning dew.",
+        "locationNote": "Block C · Heirloom Section",
+        "image": "images/orchard-blossom.jpg",
+        "imageAlt": "Mango tree branch with golden blossom panicles and young green mangoes"
+      },
+      {
+        "id": "photo-banganapalli",
+        "title": "Freshly Sliced Fibreless Banganapalli",
+        "category": "Varieties",
+        "caption": "Smooth golden Safeda mangoes with tender, fibre-free pulp harvested at peak sugar maturity.",
+        "locationNote": "Block B · Morning Pick",
+        "image": "images/mango-banganapalli.jpg",
+        "imageAlt": "Golden Banganapalli mangoes with one sliced open on a woven tray"
+      },
+      {
+        "id": "photo-himayat",
+        "title": "Heirloom Himayat (Imam Pasand) Selection",
+        "category": "Varieties",
+        "caption": "Plump aromatic heirloom fruit cherished for its rich saffron flesh and floral perfume.",
+        "locationNote": "Block C · Reserve Trees",
+        "image": "images/mango-himayat.jpg",
+        "imageAlt": "Himayat mangoes with sliced golden half on forest green ceramic platter"
+      },
+      {
+        "id": "photo-alphonso",
+        "title": "Hay-Ripened Alphonso Wooden Crate",
+        "category": "Packing",
+        "caption": "Classic slatted crate lined with dry paddy straw to encourage even saffron-blush ripening.",
+        "locationNote": "Eastern Slope · Ripening Room",
+        "image": "images/mango-alphonso.jpg",
+        "imageAlt": "Saffron-orange Alphonso mangoes resting in golden paddy straw in a wooden crate"
+      },
+      {
+        "id": "photo-neelam",
+        "title": "June Basket of Late-Season Neelam",
+        "category": "Harvest",
+        "caption": "Woven bamboo harvest baskets keeping late-summer Neelam cool beneath glossy mango leaves.",
+        "locationNote": "Southern Grove · June Harvest",
+        "image": "images/mango-neelam.jpg",
+        "imageAlt": "Neelam mangoes arranged with leaves in a handwoven bamboo basket"
+      }
+    ],
+    "videosHeading": "Orchard Harvest Reels",
+    "videosSubheading": "Short visual stories highlighting dawn orchard walks, traditional picking craft, and gentle farm packing.",
+    "videos": [
+      {
+        "id": "vid-morning",
+        "title": "Dawn Walk Through Block A",
+        "duration": "00:06",
+        "category": "Orchard Tour",
+        "description": "Morning sunbeams cut across 45 acres of mature canopies moments before the day's picking crew arrives.",
+        "videoUrl": "videos/orchard-morning.mp4",
+        "posterUrl": "images/hero-orchard.jpg",
+        "highlights": ["6:00 AM harvest start", "Natural mist & dew", "45-acre Chittoor grove"]
+      },
+      {
+        "id": "vid-harvest",
+        "title": "Bamboo-Net Picking Craft",
+        "duration": "00:06",
+        "category": "Harvest Method",
+        "description": "Zero-drop harvesting with traditional cotton-net poles keeps mango skin spotless and retains protective natural sap.",
+        "videoUrl": "videos/harvest-tradition.mp4",
+        "posterUrl": "images/orchard-harvest.jpg",
+        "highlights": ["Bruise-free picking", "Stem-on freshness", "Wicker field baskets"]
+      },
+      {
+        "id": "vid-packing",
+        "title": "Natural Paddy-Straw Packing Shed",
+        "duration": "00:06",
+        "category": "Post-Harvest Care",
+        "description": "Inside our ventilated farm shed where every fruit is hand-sorted by grade and cushioned in golden paddy hay.",
+        "videoUrl": "videos/packing-craft.mp4",
+        "posterUrl": "images/orchard-packing.jpg",
+        "highlights": ["5 kg ventilated cartons", "Carbide-free hay bed", "Same-day dispatch"]
+      }
+    ]
+  },
+  "farmingPractices": {
+    "metaTitle": "Farming Practices | Sunrise Mango Estates",
+    "metaDescription": "Discover how Sunrise Mango Estates cultivates, harvests, and naturally ripens mangoes in Chittoor using traditional orchard management.",
+    "eyebrow": "Traditional Orchard Management",
+    "heading": "How Our Mangoes Grow",
+    "lead": "Great flavour begins months before summer. Across all 3,200 trees, we follow thoughtful, low-intervention orchard care from monsoon pruning to straw ripening.",
+    "stepsHeading": "Six Stages of Orchard Stewardship",
+    "stepsSubheading": "Following the natural calendar of Andhra Pradesh rather than forcing unnatural yields.",
+    "steps": [
+      {
+        "stepNumber": "01",
+        "season": "July – September",
+        "title": "Post-Harvest Canopy Pruning & Composting",
+        "description": "After the summer harvest ends, dry branches are selectively pruned to invite sunlight and airflow deep inside every tree canopy.",
+        "detail": "Farmyard compost, neem cake, and orchard leaf mulch nourish soil microbes during the monsoon rains.",
+        "image": "images/hero-orchard.jpg",
+        "imageAlt": "Wide spaced mango trees in sunlit Chittoor orchard after canopy care"
+      },
+      {
+        "stepNumber": "02",
+        "season": "December – February",
+        "title": "Blossom Protection & Natural Pollination",
+        "description": "Cool winter nights trigger abundant golden flower panicles while resident orchard bees pollinate rows naturally.",
+        "detail": "Gentle botanical neem sprays and minimal-disturbance care protect tender panicles without harsh residues.",
+        "image": "images/orchard-blossom.jpg",
+        "imageAlt": "Close-up of mango blossom panicles and young green fruit on tree branch"
+      },
+      {
+        "stepNumber": "03",
+        "season": "February – March",
+        "title": "Root-Zone Moisture & Fruit Development",
+        "description": "Measured drip irrigation around the outer canopy supports steady fruit sizing without diluting natural sugars.",
+        "detail": "Natural thinning leaves balanced clusters on strong limbs so each mango develops full weight and aroma.",
+        "image": "images/mango-neelam.jpg",
+        "imageAlt": "Healthy orchard trees bearing ripening fruit in sunlight"
+      },
+      {
+        "stepNumber": "04",
+        "season": "April – June",
+        "title": "Early-Morning Bamboo-Net Harvesting",
+        "description": "We harvest between 6 AM and 10 AM while fruit temperature is cool, plucking each mango individually with a netted pole.",
+        "detail": "Leaving a small stem attached seals natural latex and keeps each fruit clean and unblemished.",
+        "image": "images/orchard-harvest.jpg",
+        "imageAlt": "Farmers using bamboo pole net catchers to harvest ripe mangoes"
+      },
+      {
+        "stepNumber": "05",
+        "season": "48 – 96 Hours",
+        "title": "Carbide-Free Natural Paddy-Hay Ripening",
+        "description": "Mangoes are washed gently, dried in shade, and layered inside fragrant paddy straw beds in our cool ripening room.",
+        "detail": "Natural warmth slowly converts starch into honeyed fructose — zero calcium carbide, ever.",
+        "image": "images/mango-alphonso.jpg",
+        "imageAlt": "Alphonso mangoes ripening evenly in natural golden paddy straw crate"
+      },
+      {
+        "stepNumber": "06",
+        "season": "Same-Day Dispatch",
+        "title": "Hand Grading & Ventilated Box Packing",
+        "description": "Each batch is sorted by weight and variety into breathable 5 kg retail boxes or cushioned wholesale crates.",
+        "detail": "Ready for direct family deliveries, local retail partners, and regional supermarket supply.",
+        "image": "images/orchard-packing.jpg",
+        "imageAlt": "Packer sorting and cushioning mangoes inside ventilated boxes"
+      }
+    ],
+    "calendarHeading": "Seasonal Harvest Calendar (April – June)",
+    "calendarSubheading": "Plan your home boxes and retail sourcing around each variety's peak maturity weeks.",
+    "calendar": [
+      {
+        "variety": "Banganapalli (Safeda)",
+        "months": [
+          { "month": "April", "status": "peak", "label": "Peak Harvest" },
+          { "month": "May", "status": "peak", "label": "Abundant" },
+          { "month": "June", "status": "early", "label": "Final Lots" }
+        ],
+        "notes": "Ideal for 5 kg family boxes and high-volume supermarket supply."
+      },
+      {
+        "variety": "Alphonso",
+        "months": [
+          { "month": "April", "status": "peak", "label": "Peak Aroma" },
+          { "month": "May", "status": "peak", "label": "Mid Pick" },
+          { "month": "June", "status": "off", "label": "Season Ends" }
+        ],
+        "notes": "Limited tree-matured batches cushioned in dry hay crates."
+      },
+      {
+        "variety": "Himayat (Imam Pasand)",
+        "months": [
+          { "month": "April", "status": "early", "label": "Early Blush" },
+          { "month": "May", "status": "peak", "label": "Peak Reserve" },
+          { "month": "June", "status": "late", "label": "Late Pick" }
+        ],
+        "notes": "Heirloom connoisseur variety harvested in selective smaller batches."
+      },
+      {
+        "variety": "Neelam",
+        "months": [
+          { "month": "April", "status": "off", "label": "Maturing" },
+          { "month": "May", "status": "early", "label": "First Pick" },
+          { "month": "June", "status": "peak", "label": "Peak Harvest" }
+        ],
+        "notes": "Signature late-season variety extending sweet mango supply into late June."
+      }
+    ],
+    "standardsHeading": "Our Orchard Guarantees",
+    "standards": [
+      {
+        "title": "100% Carbide-Free Promise",
+        "description": "We never use industrial ripening agents. Natural hay ripening ensures authentic sweetness from skin to stone."
+      },
+      {
+        "title": "45-Acre Single-Origin Traceability",
+        "description": "Every crate originates directly from our 3,200 family-tended trees in Lakshmipuram, Chittoor."
+      },
+      {
+        "title": "Cool-Hour Dawn Picking",
+        "description": "Harvesting before peak midday heat dramatically extends shelf life during transit to your home or store."
+      }
+    ]
+  },
+  "bulkOrders": {
+    "metaTitle": "Bulk Orders & Enquiries | Sunrise Mango Estates",
+    "metaDescription": "Submit retail box orders or wholesale mango enquiries and test the Sunrise Mango Estates demo enquiry management board.",
+    "eyebrow": "Retail Boxes & Wholesale Enquiries",
+    "heading": "Bulk Orders & Enquiry Desk",
+    "lead": "Order 5 kg family boxes or request seasonal wholesale quotations for supermarkets, fruit traders, and corporate gifting.",
+    "form": {
+      "heading": "Submit a Mango Order or Wholesale Enquiry",
+      "subheading": "Fill in your variety and quantity below. Submissions are added directly to the live demo enquiry board and can also be sent via WhatsApp.",
+      "customerLabel": "Customer / Business Name",
+      "customerPlaceholder": "e.g., FreshMart Supermarket or Ravi Kumar",
+      "phoneLabel": "Phone / WhatsApp Number",
+      "phonePlaceholder": "+91 90000 00000",
+      "cityLabel": "Delivery City / Market",
+      "cityPlaceholder": "e.g., Chittoor, Tirupati, Bengaluru, Chennai",
+      "buyerTypeLabel": "Order Category",
+      "buyerTypes": [
+        { "value": "Retail", "label": "Retail / Home Box (5–50 kg)" },
+        { "value": "Wholesale", "label": "Wholesale / Supermarket (50 kg+)" }
+      ],
+      "varietyLabel": "Mango Variety Requirement",
+      "varietyOptions": [
+        "Banganapalli",
+        "Himayat",
+        "Alphonso",
+        "Neelam",
+        "Mixed varieties"
+      ],
+      "quantityLabel": "Quantity Required (kg)",
+      "quantityPresetsKg": [5, 20, 100, 500, 1000],
+      "notesLabel": "Packing or Delivery Notes (Optional)",
+      "notesPlaceholder": "e.g., Prefer 5 kg gift boxes, semi-ripe for weekend delivery",
+      "estimatedNote": "Indicative demo estimate based on variety reference rate:",
+      "submitLabel": "Submit Enquiry (Demo)",
+      "whatsappSendLabel": "Send Quote Request on WhatsApp",
+      "successTitle": "Enquiry Recorded on Demo Board!",
+      "successMessage": "Your request has been added below under Website Enquiry Management so you can test tracking and status updates.",
+      "validationError": "Please enter your name, select a mango variety, and specify a quantity of at least 1 kg."
+    },
+    "management": {
+      "heading": "Website Enquiry Management (Demo)",
+      "subheading": "Pre-loaded with sample retail and wholesale submissions for testing enquiry triage, filtering, and WhatsApp follow-ups.",
+      "demoNote": "Sample fictional submissions stored locally in your browser. Changes persist across reloads until you reset.",
+      "filterOptions": ["All", "Retail", "Wholesale"],
+      "statusOptions": ["New", "Quoted", "Confirmed"],
+      "resetDemoLabel": "Reset Sample Data",
+      "whatsappReplyLabel": "WhatsApp Reply",
+      "emptyState": "No enquiries match this filter yet.",
+      "columns": {
+        "customer": "Customer",
+        "requirement": "Requirement",
+        "quantity": "Quantity",
+        "type": "Segment",
+        "status": "Status",
+        "actions": "Follow-up"
+      }
+    },
+    "sampleEnquiries": [
+      {
+        "id": "enq-1",
+        "customer": "Ravi Kumar",
+        "requirement": "Banganapalli",
+        "quantityKg": 20,
+        "quantityDisplay": "20 kg",
+        "buyerType": "Retail",
+        "phone": "+91 90000 00001",
+        "city": "Tirupati",
+        "notes": "Four 5 kg family boxes for weekend home delivery",
+        "status": "New",
+        "createdAt": "Sample Submission #1"
+      },
+      {
+        "id": "enq-2",
+        "customer": "Suresh Traders",
+        "requirement": "Mixed varieties",
+        "quantityKg": 500,
+        "quantityDisplay": "500 kg",
+        "buyerType": "Wholesale",
+        "phone": "+91 90000 00002",
+        "city": "Bengaluru",
+        "notes": "Weekly wholesale crate dispatch (Banganapalli + Alphonso)",
+        "status": "Quoted",
+        "createdAt": "Sample Submission #2"
+      },
+      {
+        "id": "enq-3",
+        "customer": "Priya Sharma",
+        "requirement": "Himayat",
+        "quantityKg": 10,
+        "quantityDisplay": "10 kg",
+        "buyerType": "Retail",
+        "phone": "+91 90000 00003",
+        "city": "Chennai",
+        "notes": "Two 5 kg boxes for family gifting",
+        "status": "Confirmed",
+        "createdAt": "Sample Submission #3"
+      },
+      {
+        "id": "enq-4",
+        "customer": "FreshMart Supermarket",
+        "requirement": "Banganapalli",
+        "quantityKg": 1000,
+        "quantityDisplay": "1,000 kg",
+        "buyerType": "Wholesale",
+        "phone": "+91 90000 00004",
+        "city": "Hyderabad",
+        "notes": "Graded retail-ready store cartons for summer promotion",
+        "status": "Quoted",
+        "createdAt": "Sample Submission #4"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Contact Us | Sunrise Mango Estates",
+    "metaDescription": "Reach Sunrise Mango Estates in Lakshmipuram, Chittoor via WhatsApp, phone, email, or Instagram between 8 AM and 6 PM.",
+    "eyebrow": "Reach Our Orchard Desk",
+    "heading": "Visit or Message Sunrise Mango Estates",
+    "lead": "Planning a seasonal box order, orchard visit, or wholesale partnership? Connect directly with our Chittoor farm desk during harvest hours.",
+    "cardsHeading": "Business Contact Details",
+    "cardLabels": {
+      "phone": "Phone",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "address": "Address",
+      "workingHours": "Working hours"
+    },
+    "whatsappCardCta": "Start WhatsApp Chat",
+    "form": {
+      "heading": "Send Us a Message",
+      "subheading": "Leave your query below for an immediate demo confirmation or launch it straight in WhatsApp.",
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Enter your full name",
+      "phoneLabel": "Phone or Email",
+      "phonePlaceholder": "+91 90000 00000 or name@example.com",
+      "subjectLabel": "Topic",
+      "subjectPlaceholder": "e.g., Retail 5 kg Box Enquiry, Orchard Visit, Wholesale Supply",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us which mango varieties or quantities you are looking for...",
+      "submitLabel": "Send Message (Demo)",
+      "whatsappSubmitLabel": "Send via WhatsApp",
+      "successTitle": "Message Received!",
+      "successMessage": "Thank you for contacting Sunrise Mango Estates (demo mode). During harvest season our farm desk responds between 8 AM – 6 PM."
+    },
+    "location": {
+      "heading": "Orchard Location & Connectivity",
+      "subheading": "Located in Lakshmipuram, Chittoor District, Andhra Pradesh — right in the celebrated South Indian mango corridor.",
+      "regionBadge": "Chittoor Mango Belt · Andhra Pradesh",
+      "corridors": [
+        { "city": "Chittoor Town", "distance": "~18 km", "driveTime": "25 mins" },
+        { "city": "Tirupati", "distance": "~70 km", "driveTime": "1 hr 30 mins" },
+        { "city": "Bengaluru", "distance": "~185 km", "driveTime": "3 hrs 30 mins" },
+        { "city": "Chennai", "distance": "~160 km", "driveTime": "3 hrs 15 mins" }
+      ],
+      "directionsNote": "Demo location coordinates for Sunrise Mango Estates, Lakshmipuram, Chittoor, AP. Please call ahead before orchard visits during the April – June harvest."
+    }
+  },
+  "contactDetails": {
+    "phone": "+91 90000 00000",
+    "phoneHref": "tel:+919000000000",
+    "whatsapp": "+91 90000 00000",
+    "whatsappDigits": "919000000000",
+    "email": "hello@sunrisemango.example",
+    "instagram": "@sunrisemangoestates",
+    "instagramUrl": "https://instagram.com/sunrisemangoestates",
+    "address": "Lakshmipuram, Chittoor, AP",
+    "fullAddress": "Lakshmipuram, Chittoor, Andhra Pradesh",
+    "workingHours": "8 AM – 6 PM",
+    "placeholderNote": "These are placeholders, not actual business contacts."
+  },
+  "footer": {
+    "summary": "Family-owned mango orchards cultivating Banganapalli, Himayat, Alphonso, and Neelam mangoes across 45 acres in Chittoor since 2008.",
+    "quickLinksTitle": "Explore Farm",
+    "varietiesTitle": "Mango Varieties",
+    "contactTitle": "Orchard Desk",
+    "demoNotice": "All farm data, prices, enquiries, and contacts on this site are fictional demo content created for website demonstration.",
+    "copyright": "© Sunrise Mango Estates · Lakshmipuram, Chittoor, Andhra Pradesh"
+  }
+}
