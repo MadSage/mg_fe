@@ -193,8 +193,9 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
       left: 0.75rem;
       padding: 0.25rem 0.65rem;
       border-radius: var(--radius-pill);
-      background: rgba(23, 75, 43, 0.88);
-      color: var(--mango-gold);
+      background: rgba(255, 253, 247, 0.92);
+      color: var(--forest-green);
+      border: 1px solid var(--border-warm);
       font-size: 0.74rem;
       font-weight: 700;
     }
@@ -238,7 +239,7 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
     .video-wrap {
       position: relative;
       aspect-ratio: 16 / 9;
-      background: var(--forest-green-deep);
+      background: var(--cream);
     }
 
     .video-wrap video {
@@ -253,8 +254,9 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
       right: 0.7rem;
       padding: 0.22rem 0.58rem;
       border-radius: var(--radius-pill);
-      background: rgba(15, 53, 30, 0.85);
-      color: var(--mango-gold);
+      background: rgba(255, 253, 247, 0.92);
+      color: var(--forest-green);
+      border: 1px solid var(--border-warm);
       font-size: 0.75rem;
       font-weight: 700;
       pointer-events: none;
@@ -297,7 +299,7 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
       position: fixed;
       inset: 0;
       z-index: 1200;
-      background: rgba(15, 53, 30, 0.82);
+      background: rgba(23, 75, 43, 0.45);
       backdrop-filter: blur(6px);
       display: flex;
       align-items: center;
@@ -325,9 +327,9 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 245, 223, 0.4);
-      background: rgba(15, 53, 30, 0.88);
-      color: var(--cream);
+      border: 1px solid var(--border-warm);
+      background: rgba(255, 253, 247, 0.94);
+      color: var(--forest-green);
       font-weight: 700;
       cursor: pointer;
     }

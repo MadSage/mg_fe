@@ -109,10 +109,11 @@ import { SiteContentService } from '../../../core/services/site-content.service'
       left: 0.9rem;
       padding: 0.32rem 0.78rem;
       border-radius: var(--radius-pill);
-      background: rgba(23, 75, 43, 0.9);
-      color: var(--cream);
+      background: rgba(255, 253, 247, 0.93);
+      color: var(--forest-green);
+      border: 1px solid rgba(23, 75, 43, 0.14);
       font-size: 0.76rem;
-      font-weight: 600;
+      font-weight: 700;
       backdrop-filter: blur(6px);
     }
 

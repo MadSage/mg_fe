@@ -206,8 +206,9 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
     }
 
     .estimator-summary {
-      background: linear-gradient(155deg, var(--forest-green-deep) 0%, var(--forest-green) 100%);
-      color: var(--cream);
+      background: linear-gradient(155deg, var(--cream-light) 0%, var(--mango-gold-soft) 100%);
+      color: var(--ink-primary);
+      border-left: 1px solid var(--border-warm);
       padding: clamp(1.5rem, 3.5vw, 2.5rem);
       display: flex;
       flex-direction: column;
@@ -215,7 +216,7 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
     }
 
     .summary-eyebrow {
-      color: var(--mango-gold);
+      color: var(--leaf-green);
       font-weight: 700;
       font-size: 0.86rem;
       text-transform: uppercase;
@@ -226,7 +227,7 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
       font-family: var(--font-display);
       font-size: clamp(2.4rem, 4vw, 3.25rem);
       font-weight: 700;
-      color: var(--cream);
+      color: var(--forest-green);
       margin-top: 0.35rem;
       line-height: 1.1;
     }
@@ -234,13 +235,13 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
     .summary-label {
       margin-top: 0.35rem;
       font-size: 0.9rem;
-      color: rgba(255, 245, 223, 0.78);
+      color: var(--ink-secondary);
     }
 
     .summary-boxes {
       margin-top: 0.85rem;
       font-size: 0.92rem;
-      color: var(--mango-gold);
+      color: var(--forest-green);
       font-weight: 600;
     }
 

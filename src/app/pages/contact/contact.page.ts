@@ -160,31 +160,31 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
           <!-- Clean Bespoke Regional Corridor Visual -->
           <div class="corridor-map" aria-hidden="true">
             <svg viewBox="0 0 420 220" role="img" aria-label="Chittoor Orchard Regional Map">
-              <rect width="420" height="220" rx="14" fill="#174B2B" />
+              <rect width="420" height="220" rx="14" fill="#EEF5E4" stroke="#D5E3C3" stroke-width="2" />
               <path
                 d="M 40 165 Q 150 115 210 110 T 380 55"
                 fill="none"
-                stroke="#F4C542"
+                stroke="#E5B224"
                 stroke-width="3"
                 stroke-dasharray="7 5"
               />
               <path
                 d="M 70 48 Q 165 98 210 110 T 345 182"
                 fill="none"
-                stroke="#6D963F"
+                stroke="#5B8431"
                 stroke-width="2.5"
               />
-              <circle cx="210" cy="110" r="14" fill="#F4C542" />
-              <circle cx="210" cy="110" r="24" fill="none" stroke="#F4C542" stroke-opacity="0.45" stroke-width="2" />
-              <text x="210" y="148" text-anchor="middle" fill="#FFF5DF" font-size="11.5" font-weight="700">
+              <circle cx="210" cy="110" r="14" fill="#F4C542" stroke="#174B2B" stroke-width="2" />
+              <circle cx="210" cy="110" r="24" fill="none" stroke="#E5B224" stroke-opacity="0.55" stroke-width="2" />
+              <text x="210" y="148" text-anchor="middle" fill="#174B2B" font-size="11.5" font-weight="700">
                 Sunrise Mango Estates · Lakshmipuram
               </text>
-              <circle cx="70" cy="48" r="5" fill="#FFF5DF" />
-              <text x="70" y="36" text-anchor="middle" fill="#FFF5DF" font-size="10">Bengaluru</text>
-              <circle cx="380" cy="55" r="5" fill="#FFF5DF" />
-              <text x="366" y="42" text-anchor="middle" fill="#FFF5DF" font-size="10">Tirupati</text>
-              <circle cx="345" cy="182" r="5" fill="#FFF5DF" />
-              <text x="345" y="201" text-anchor="middle" fill="#FFF5DF" font-size="10">Chennai</text>
+              <circle cx="70" cy="48" r="5" fill="#174B2B" />
+              <text x="70" y="36" text-anchor="middle" fill="#174B2B" font-size="10" font-weight="600">Bengaluru</text>
+              <circle cx="380" cy="55" r="5" fill="#174B2B" />
+              <text x="366" y="42" text-anchor="middle" fill="#174B2B" font-size="10" font-weight="600">Tirupati</text>
+              <circle cx="345" cy="182" r="5" fill="#174B2B" />
+              <text x="345" y="201" text-anchor="middle" fill="#174B2B" font-size="10" font-weight="600">Chennai</text>
             </svg>
           </div>
 

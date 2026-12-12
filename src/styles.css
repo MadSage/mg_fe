@@ -1,23 +1,23 @@
 :root {
-  /* Core Sunrise Mango Estates Brand Palette */
+  /* Core Sunrise Mango Estates Light Palette */
   --forest-green: #174b2b;
-  --forest-green-deep: #0f351e;
-  --forest-green-soft: #21613a;
-  --leaf-green: #6d963f;
-  --leaf-green-soft: #eaf2df;
+  --forest-green-deep: #123c22;
+  --forest-green-soft: #24663d;
+  --leaf-green: #5b8431;
+  --leaf-green-soft: #eef5e4;
   --mango-gold: #f4c542;
-  --mango-gold-warm: #e5ad1e;
-  --mango-gold-soft: #fef2cc;
+  --mango-gold-warm: #e5b224;
+  --mango-gold-soft: #fef4d4;
   --cream: #fff5df;
-  --cream-light: #fffaf0;
+  --cream-light: #fffcf4;
   --surface-white: #ffffff;
 
   /* Ink & Borders */
-  --ink-primary: #16281b;
-  --ink-secondary: #435748;
-  --ink-muted: #5d7061;
-  --border-warm: rgba(23, 75, 43, 0.13);
-  --border-gold: rgba(244, 197, 66, 0.45);
+  --ink-primary: #1a2e20;
+  --ink-secondary: #435949;
+  --ink-muted: #5d7262;
+  --border-warm: rgba(23, 75, 43, 0.12);
+  --border-gold: rgba(244, 197, 66, 0.55);
 
   /* Typography */
   --font-display: 'Fraunces', 'C059', 'Bitstream Charter', Georgia, 'Times New Roman', serif;
@@ -44,14 +44,14 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  background-color: var(--cream);
+  background-color: var(--cream-light);
   color: var(--ink-primary);
 }
 
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background-color: var(--cream);
+  background-color: var(--cream-light);
   color: var(--ink-primary);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -124,19 +124,21 @@ textarea {
 }
 
 .section-alt {
-  background-color: var(--cream-light);
+  background-color: var(--cream);
 }
 
 .section-forest {
-  background-color: var(--forest-green);
-  color: var(--cream);
+  background: linear-gradient(135deg, var(--leaf-green-soft) 0%, var(--cream) 100%);
+  color: var(--ink-primary);
+  border-top: 1px solid var(--border-warm);
+  border-bottom: 1px solid var(--border-warm);
 }
 
 .section-forest h1,
 .section-forest h2,
 .section-forest h3,
 .section-forest h4 {
-  color: var(--cream);
+  color: var(--forest-green);
 }
 
 .eyebrow {
@@ -159,7 +161,7 @@ textarea {
 }
 
 .section-forest .eyebrow {
-  color: var(--mango-gold);
+  color: var(--leaf-green);
 }
 
 .section-header {
@@ -188,7 +190,7 @@ textarea {
 }
 
 .section-forest .section-header p {
-  color: rgba(255, 245, 223, 0.86);
+  color: var(--ink-secondary);
 }
 
 /* Buttons */
@@ -251,14 +253,14 @@ textarea {
 }
 
 .btn-outline-light {
-  background-color: rgba(255, 245, 223, 0.08);
-  color: var(--cream);
-  border-color: rgba(255, 245, 223, 0.45);
+  background-color: rgba(255, 255, 255, 0.78);
+  color: var(--forest-green);
+  border-color: rgba(23, 75, 43, 0.28);
 }
 
 .btn-outline-light:hover {
-  background-color: rgba(255, 245, 223, 0.18);
-  border-color: var(--mango-gold);
+  background-color: var(--surface-white);
+  border-color: var(--forest-green);
 }
 
 .btn-sm {

@@ -92,8 +92,8 @@ import { BrandSealComponent } from '../brand-seal/brand-seal.component';
   `,
   styles: `
     .site-footer {
-      background-color: var(--forest-green-deep);
-      color: rgba(255, 245, 223, 0.88);
+      background: linear-gradient(180deg, var(--cream) 0%, #f7ebd0 100%);
+      color: var(--ink-secondary);
       border-top: 4px solid var(--mango-gold);
       padding-top: clamp(3rem, 5vw, 4.5rem);
     }
@@ -112,31 +112,31 @@ import { BrandSealComponent } from '../brand-seal/brand-seal.component';
     }
 
     .footer-brand h3 {
-      color: var(--mango-gold);
+      color: var(--forest-green);
       font-size: 1.35rem;
     }
 
     .footer-tagline {
       margin-top: 0.25rem;
       font-weight: 600;
-      color: var(--cream);
+      color: var(--forest-green);
       font-size: 0.96rem;
     }
 
     .footer-sub {
       font-size: 0.85rem;
-      color: rgba(255, 245, 223, 0.72);
+      color: var(--ink-muted);
     }
 
     .footer-summary {
       margin-top: 1.1rem;
       font-size: 0.92rem;
-      color: rgba(255, 245, 223, 0.8);
+      color: var(--ink-secondary);
       max-width: 38ch;
     }
 
     .footer-col h4 {
-      color: var(--mango-gold);
+      color: var(--forest-green);
       font-size: 1.05rem;
       margin-bottom: 0.95rem;
     }
@@ -156,17 +156,17 @@ import { BrandSealComponent } from '../brand-seal/brand-seal.component';
       gap: 0.6rem;
       text-decoration: none;
       font-size: 0.92rem;
-      color: rgba(255, 245, 223, 0.84);
+      color: var(--ink-secondary);
       transition: color var(--transition-base);
     }
 
     .footer-col ul a:hover {
-      color: var(--mango-gold);
+      color: var(--forest-green);
     }
 
     .variety-rate {
-      color: var(--mango-gold);
-      font-weight: 600;
+      color: var(--leaf-green);
+      font-weight: 700;
       white-space: nowrap;
     }
 
@@ -185,13 +185,14 @@ import { BrandSealComponent } from '../brand-seal/brand-seal.component';
     }
 
     .contact-list dt {
-      color: rgba(255, 245, 223, 0.64);
+      color: var(--ink-muted);
       font-weight: 600;
     }
 
     .contact-list dd {
       margin: 0;
-      color: var(--cream);
+      color: var(--forest-green);
+      font-weight: 600;
       word-break: break-word;
     }
 
@@ -200,14 +201,14 @@ import { BrandSealComponent } from '../brand-seal/brand-seal.component';
     }
 
     .contact-list a:hover {
-      color: var(--mango-gold);
+      color: var(--leaf-green);
       text-decoration: underline;
     }
 
     .footer-bottom {
-      border-top: 1px solid rgba(255, 245, 223, 0.14);
+      border-top: 1px solid var(--border-warm);
       padding-block: 1.15rem;
-      background-color: rgba(0, 0, 0, 0.18);
+      background-color: rgba(255, 253, 247, 0.72);
       font-size: 0.82rem;
     }
 
@@ -220,7 +221,8 @@ import { BrandSealComponent } from '../brand-seal/brand-seal.component';
     }
 
     .demo-disclaimer {
-      color: var(--mango-gold);
+      color: var(--forest-green);
+      font-weight: 600;
     }
 
     @media (max-width: 980px) {

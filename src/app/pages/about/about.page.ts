@@ -240,18 +240,19 @@ import { PageBannerComponent } from '../../shared/components/page-banner/page-ba
     .pillar-card {
       padding: 1.6rem;
       border-radius: var(--radius-md);
-      background: rgba(255, 245, 223, 0.08);
-      border: 1px solid rgba(244, 197, 66, 0.28);
+      background: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      box-shadow: var(--shadow-soft);
     }
 
     .pillar-card h3 {
-      color: var(--mango-gold);
+      color: var(--forest-green);
       font-size: 1.25rem;
     }
 
     .pillar-card p {
       margin-top: 0.65rem;
-      color: rgba(255, 245, 223, 0.85);
+      color: var(--ink-secondary);
       font-size: 0.95rem;
     }
 

@@ -204,8 +204,8 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
   `,
   styles: `
     .hero {
-      background: linear-gradient(135deg, var(--forest-green-deep) 0%, var(--forest-green) 62%, #205936 100%);
-      color: var(--cream);
+      background: linear-gradient(135deg, var(--surface-white) 0%, var(--cream) 58%, var(--leaf-green-soft) 100%);
+      color: var(--ink-primary);
       padding-block: clamp(2.8rem, 5vw, 4.5rem);
       border-bottom: 4px solid var(--mango-gold);
     }
@@ -218,11 +218,11 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
     }
 
     .hero-copy .eyebrow {
-      color: var(--mango-gold);
+      color: var(--leaf-green);
     }
 
     .hero-copy h1 {
-      color: var(--cream);
+      color: var(--forest-green);
       font-size: clamp(2.4rem, 4.8vw, 3.85rem);
       margin-top: 0.75rem;
     }
@@ -230,7 +230,7 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
     .hero-sub {
       margin-top: 1.1rem;
       font-size: 1.08rem;
-      color: rgba(255, 245, 223, 0.9);
+      color: var(--ink-secondary);
       max-width: 56ch;
     }
 
@@ -242,11 +242,11 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
       flex-direction: column;
       gap: 0.15rem;
       font-size: 0.94rem;
-      color: rgba(255, 245, 223, 0.85);
+      color: var(--ink-secondary);
     }
 
     .hero-tagline strong {
-      color: var(--mango-gold);
+      color: var(--forest-green);
     }
 
     .hero-actions {
@@ -260,7 +260,7 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
       position: relative;
       border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 2px solid rgba(244, 197, 66, 0.45);
+      border: 2px solid var(--border-gold);
       box-shadow: var(--shadow-elevated);
       aspect-ratio: 16 / 10;
     }
@@ -274,21 +274,22 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
       gap: 0.75rem;
       padding: 0.55rem 1rem 0.55rem 0.6rem;
       border-radius: var(--radius-md);
-      background: rgba(15, 53, 30, 0.92);
-      border: 1px solid rgba(244, 197, 66, 0.45);
+      background: rgba(255, 253, 247, 0.94);
+      border: 1px solid var(--border-gold);
       backdrop-filter: blur(8px);
+      box-shadow: var(--shadow-soft);
     }
 
     .badge-title {
       font-family: var(--font-display);
-      color: var(--mango-gold);
+      color: var(--forest-green);
       font-weight: 700;
       font-size: 0.96rem;
     }
 
     .badge-sub {
       font-size: 0.78rem;
-      color: rgba(255, 245, 223, 0.86);
+      color: var(--ink-secondary);
     }
 
     .stats-grid {
@@ -440,7 +441,7 @@ import { VarietyCardComponent } from '../../shared/components/variety-card/varie
 
     .bulk-copy p {
       margin-top: 0.85rem;
-      color: rgba(255, 245, 223, 0.86);
+      color: var(--ink-secondary);
     }
 
     .bulk-actions {

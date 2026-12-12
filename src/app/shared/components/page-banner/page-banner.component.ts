@@ -29,8 +29,8 @@ import { SiteContentService } from '../../../core/services/site-content.service'
     .page-banner {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(135deg, var(--forest-green-deep) 0%, var(--forest-green) 65%, #235e39 100%);
-      color: var(--cream);
+      background: linear-gradient(135deg, var(--surface-white) 0%, var(--cream) 55%, var(--leaf-green-soft) 100%);
+      color: var(--ink-primary);
       padding-block: clamp(2.8rem, 5vw, 4.2rem);
       border-bottom: 3px solid var(--mango-gold);
     }
@@ -41,7 +41,7 @@ import { SiteContentService } from '../../../core/services/site-content.service'
       width: 480px;
       height: 480px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(244, 197, 66, 0.2) 0%, rgba(244, 197, 66, 0) 70%);
+      background: radial-gradient(circle, rgba(244, 197, 66, 0.34) 0%, rgba(244, 197, 66, 0) 70%);
       pointer-events: none;
     }
 
@@ -64,12 +64,12 @@ import { SiteContentService } from '../../../core/services/site-content.service'
       align-items: center;
       gap: 0.5rem;
       font-size: 0.85rem;
-      color: rgba(255, 245, 223, 0.78);
+      color: var(--ink-secondary);
     }
 
     .breadcrumb a {
       text-decoration: none;
-      color: var(--mango-gold);
+      color: var(--forest-green);
       font-weight: 600;
     }
 
@@ -82,17 +82,17 @@ import { SiteContentService } from '../../../core/services/site-content.service'
       font-weight: 600;
       padding: 0.3rem 0.75rem;
       border-radius: var(--radius-pill);
-      background: rgba(255, 245, 223, 0.12);
-      border: 1px solid rgba(244, 197, 66, 0.35);
-      color: var(--mango-gold);
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-gold);
+      color: var(--forest-green);
     }
 
     .eyebrow {
-      color: var(--mango-gold);
+      color: var(--leaf-green);
     }
 
     h1 {
-      color: var(--cream);
+      color: var(--forest-green);
       font-size: clamp(2.1rem, 4.5vw, 3.25rem);
       margin-top: 0.65rem;
       max-width: 780px;
@@ -102,7 +102,7 @@ import { SiteContentService } from '../../../core/services/site-content.service'
       margin-top: 1rem;
       max-width: 680px;
       font-size: 1.08rem;
-      color: rgba(255, 245, 223, 0.88);
+      color: var(--ink-secondary);
     }
   `,
 })

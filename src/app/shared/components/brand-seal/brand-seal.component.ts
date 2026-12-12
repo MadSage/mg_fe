@@ -18,22 +18,22 @@ import { SiteContentService } from '../../../core/services/site-content.service'
             <path id="sealTopArc" d="M 30,110 A 80,80 0 1,1 190,110" />
             <path id="sealBottomArc" d="M 192,114 A 82,82 0 0,1 28,114" />
           </defs>
-          <circle cx="110" cy="110" r="104" fill="#174B2B" stroke="#F4C542" stroke-width="3" />
+          <circle cx="110" cy="110" r="104" fill="#FFFDF7" stroke="#6D963F" stroke-width="3" />
           <circle
             cx="110"
             cy="110"
             r="96"
             fill="none"
-            stroke="#FFF5DF"
+            stroke="#174B2B"
             stroke-width="1"
             stroke-dasharray="3 4"
-            opacity="0.55"
+            opacity="0.35"
           />
-          <circle cx="110" cy="110" r="64" fill="#FFF5DF" stroke="#6D963F" stroke-width="2.5" />
+          <circle cx="110" cy="110" r="64" fill="#FFF5DF" stroke="#F4C542" stroke-width="2.5" />
 
           <!-- Sun Rays & Horizon -->
-          <path d="M56 122 Q110 108 164 122 L164 142 Q110 165 56 142 Z" fill="#6D963F" opacity="0.22" />
-          <path d="M74 114 A36 36 0 0 1 146 114 Z" fill="#F4C542" opacity="0.35" />
+          <path d="M56 122 Q110 108 164 122 L164 142 Q110 165 56 142 Z" fill="#6D963F" opacity="0.24" />
+          <path d="M74 114 A36 36 0 0 1 146 114 Z" fill="#F4C542" opacity="0.4" />
           <line x1="110" y1="54" x2="110" y2="66" stroke="#E5AD1E" stroke-width="2.5" stroke-linecap="round" />
           <line x1="78" y1="68" x2="86" y2="76" stroke="#E5AD1E" stroke-width="2.5" stroke-linecap="round" />
           <line x1="142" y1="68" x2="134" y2="76" stroke="#E5AD1E" stroke-width="2.5" stroke-linecap="round" />
@@ -48,10 +48,10 @@ import { SiteContentService } from '../../../core/services/site-content.service'
           <path
             d="M95 104 C93 117 97 129 106 136"
             fill="none"
-            stroke="#FFF5DF"
+            stroke="#FFFDF7"
             stroke-width="3"
             stroke-linecap="round"
-            opacity="0.75"
+            opacity="0.85"
           />
           <path
             d="M111 71 C119 57 136 53 145 60 C137 70 123 75 111 71 Z"
@@ -61,11 +61,11 @@ import { SiteContentService } from '../../../core/services/site-content.service'
           />
           <path
             d="M108 71 C98 61 86 60 80 67 C88 74 99 76 108 71 Z"
-            fill="#174B2B"
+            fill="#24663D"
           />
 
           <text
-            fill="#F4C542"
+            fill="#174B2B"
             font-family="Fraunces, Georgia, serif"
             font-size="14"
             font-weight="700"
@@ -76,7 +76,7 @@ import { SiteContentService } from '../../../core/services/site-content.service'
             </textPath>
           </text>
           <text
-            fill="#FFF5DF"
+            fill="#5B8431"
             font-family="Plus Jakarta Sans, sans-serif"
             font-size="8.4"
             font-weight="700"
@@ -97,7 +97,7 @@ import { SiteContentService } from '../../../core/services/site-content.service'
           aria-hidden="true"
           class="lockup-icon"
         >
-          <circle cx="32" cy="32" r="30" fill="#174B2B" />
+          <circle cx="32" cy="32" r="30" fill="#FFF5DF" stroke="#6D963F" stroke-width="2" />
           <circle
             cx="32"
             cy="32"
@@ -107,16 +107,16 @@ import { SiteContentService } from '../../../core/services/site-content.service'
             stroke-width="1.4"
             stroke-dasharray="2.5 2.5"
           />
-          <path d="M16 37a16 16 0 0 1 32 0" fill="#F4C542" opacity="0.28" />
-          <path d="M33 17c9 0 15 7 14 16-1 9-8 16-15 16-5 0-9-3-10-8-2-10 2-24 11-24Z" fill="#F4C542" />
+          <path d="M16 37a16 16 0 0 1 32 0" fill="#F4C542" opacity="0.35" />
+          <path d="M33 17c9 0 15 7 14 16-1 9-8 16-15 16-5 0-9-3-10-8-2-10 2-24 11-24Z" fill="#F4C542" stroke="#174B2B" stroke-width="1.5" />
           <path d="M32 16c4-5 10-7 14-4-3 4-7 7-13 6Z" fill="#6D963F" />
           <path
             d="M24 30c-1 6 1 11 5 14"
             fill="none"
-            stroke="#FFF5DF"
+            stroke="#FFFDF7"
             stroke-width="2"
             stroke-linecap="round"
-            opacity="0.8"
+            opacity="0.85"
           />
         </svg>
         <span class="lockup-text">
