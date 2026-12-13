@@ -31,10 +31,10 @@
 
 .step-season {
   font-size: 0.71rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--leaf-green);
+  letter-spacing: 0.1em;
+  color: var(--mango-orange-text);
 }
 
 .step-body h3 {
@@ -116,9 +116,9 @@
 }
 
 .month-cell[data-status='peak'] .month-badge {
-  background: var(--mango-gold-soft);
-  border: 1px solid var(--border-gold);
-  color: var(--forest-green);
+  background: var(--mango-orange-soft);
+  border: 1px solid rgba(200, 66, 8, 0.25);
+  color: var(--mango-orange-text);
 }
 
 .month-cell[data-status='early'] .month-badge,
@@ -139,7 +139,7 @@
 
 .standard-card {
   padding: 1.85rem;
-  border-top: 2px solid var(--mango-gold-warm);
+  border-top: 3px solid var(--mango-orange-bright);
 }
 
 .standard-card h3 {
@@ -175,6 +175,7 @@
   .steps-grid,
   .standards-grid {
     grid-template-columns: 1fr;
+    gap: 1.05rem;
   }
 
   .step-body,
@@ -202,6 +203,7 @@
   }
 
   .cta-row {
+    margin-top: 1.5rem;
     flex-direction: column;
   }
 

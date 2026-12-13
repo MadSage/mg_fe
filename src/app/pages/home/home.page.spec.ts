@@ -24,5 +24,7 @@ describe('HomePage', () => {
     expect(compiled.textContent).toContain('Mallika');
     expect(compiled.textContent).toContain('Chakkara Gutli');
     expect(compiled.textContent).toContain('Acres of farmland');
+    expect(compiled.textContent).toContain('Bulk Orders Available');
+    expect(compiled.textContent).toContain('What Homes & Trade Buyers Say');
   });
 });

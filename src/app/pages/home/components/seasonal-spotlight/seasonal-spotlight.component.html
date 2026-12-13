@@ -1,0 +1,33 @@
+@if (spotlights().length > 0) {
+  <section class="spotlight-section">
+    <div class="container">
+      <div class="spotlight-grid">
+        @for (card of spotlights(); track card.id) {
+          <article class="spotlight-card" [attr.data-tone]="card.tone">
+            <div class="spotlight-copy">
+              <span class="spotlight-kicker">{{ card.kicker }}</span>
+              <h3>{{ card.title }}</h3>
+              <p>{{ card.subtitle }}</p>
+              <a
+                [routerLink]="card.route"
+                [queryParams]="card.queryVariety ? { variety: card.queryVariety } : null"
+                class="btn btn-outline btn-sm spotlight-btn"
+              >
+                {{ card.ctaLabel }} →
+              </a>
+            </div>
+            <div class="spotlight-media">
+              <img
+                [src]="card.image"
+                [alt]="card.imageAlt"
+                loading="lazy"
+                width="400"
+                height="400"
+              />
+            </div>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+}

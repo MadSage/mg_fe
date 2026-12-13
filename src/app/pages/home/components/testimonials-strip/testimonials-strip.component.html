@@ -1,0 +1,26 @@
+@if (testimonials(); as section) {
+  <section class="section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">{{ section.eyebrow }}</span>
+        <h2>{{ section.heading }}</h2>
+        <p>{{ section.subheading }}</p>
+      </div>
+
+      <div class="reviews-grid">
+        @for (review of section.items; track review.id) {
+          <article class="review-card card-surface">
+            <div class="review-stars" [attr.aria-label]="review.rating + ' out of 5 stars'">
+              ★★★★★
+            </div>
+            <p class="review-quote">“{{ review.quote }}”</p>
+            <div class="review-author">
+              <strong>{{ review.author }}</strong>
+              <span>{{ review.role }}</span>
+            </div>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+}

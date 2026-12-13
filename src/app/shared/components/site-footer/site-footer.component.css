@@ -19,9 +19,9 @@
 }
 
 .footer-brand h3 {
-  color: var(--forest-green);
-  font-size: 1.3rem;
-  font-weight: 500;
+  color: var(--ink-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
 }
 
 .footer-tagline {
@@ -71,12 +71,12 @@
 }
 
 .footer-col ul a:hover {
-  color: var(--forest-green);
+  color: var(--mango-orange-text);
 }
 
 .variety-rate {
-  color: var(--forest-green);
-  font-weight: 600;
+  color: var(--leaf-green);
+  font-weight: 700;
   white-space: nowrap;
 }
 
@@ -111,7 +111,7 @@
 }
 
 .contact-list a:hover {
-  color: var(--leaf-green);
+  color: var(--mango-orange-text);
   text-decoration: underline;
 }
 
@@ -140,13 +140,25 @@
 
 @media (max-width: 600px) {
   .site-footer {
-    padding-top: 2.75rem;
+    padding-top: 2.5rem;
   }
 
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 1.8rem;
-    padding-bottom: 2.25rem;
+    gap: 1.55rem;
+    padding-bottom: 2rem;
+  }
+
+  .seal-row {
+    gap: 0.9rem;
+  }
+
+  .footer-summary {
+    margin-top: 1rem;
+  }
+
+  .footer-col h4 {
+    margin-bottom: 0.72rem;
   }
 
   .footer-col ul a {
@@ -160,6 +172,7 @@
   }
 
   .footer-bottom {
-    padding-bottom: max(1.35rem, env(safe-area-inset-bottom));
+    padding-block: 1.1rem max(1.35rem, env(safe-area-inset-bottom));
+    gap: 0.45rem 0.75rem;
   }
 }

@@ -3,11 +3,20 @@ import { RouterLink } from '@angular/router';
 import { SiteContentService } from '@core';
 import { VarietyCardComponent } from '@shared';
 import { HomeHeroComponent } from './components/home-hero/home-hero.component';
+import { SeasonalSpotlightComponent } from './components/seasonal-spotlight/seasonal-spotlight.component';
 import { StatsLedgerComponent } from './components/stats-ledger/stats-ledger.component';
+import { TestimonialsStripComponent } from './components/testimonials-strip/testimonials-strip.component';
 
 @Component({
   selector: 'app-home-page',
-  imports: [RouterLink, VarietyCardComponent, HomeHeroComponent, StatsLedgerComponent],
+  imports: [
+    RouterLink,
+    VarietyCardComponent,
+    HomeHeroComponent,
+    StatsLedgerComponent,
+    SeasonalSpotlightComponent,
+    TestimonialsStripComponent,
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './home.page.html',
   styleUrl: './home.page.css',

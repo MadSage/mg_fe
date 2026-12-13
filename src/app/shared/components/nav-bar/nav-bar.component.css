@@ -25,8 +25,9 @@
   left: 0;
   right: 0;
   bottom: 0;
-  height: 1.5px;
-  background-color: var(--mango-gold-warm);
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--mango-orange-bright);
   transform: scaleX(0);
   transform-origin: center;
   transition: transform var(--transition-base);
@@ -34,7 +35,7 @@
 
 .nav-horizontal .nav-item:hover,
 .nav-horizontal .nav-item.is-active {
-  color: var(--forest-green);
+  color: var(--mango-orange-text);
 }
 
 .nav-horizontal .nav-item.is-active {
@@ -71,7 +72,7 @@
 
 .nav-vertical .nav-item:hover,
 .nav-vertical .nav-item.is-active {
-  color: var(--forest-green);
+  color: var(--mango-orange-text);
 }
 
 .nav-vertical .nav-item.is-active {
@@ -79,5 +80,5 @@
 }
 
 .nav-vertical .nav-item.is-active .nav-arrow {
-  color: var(--forest-green);
+  color: var(--mango-orange-text);
 }

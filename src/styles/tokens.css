@@ -1,37 +1,44 @@
 :root {
-  /* SRS Mango Business — Quiet Luxury Light Palette */
+  /* SRS Mango Business — Clean Modern Harvest Palette (inspired by srcmango.in) */
   --forest-green: #174b2b;
   --forest-green-deep: #113820;
   --forest-green-soft: #235e3a;
-  --leaf-green: #5b8431;
-  --leaf-green-soft: #eef4e5;
+  --leaf-green: #2e7d32;
+  --leaf-green-soft: #eef8f0;
+  --mango-orange: #c84208;
+  --mango-orange-bright: #fe611d;
+  --mango-orange-hover: #b23906;
+  --mango-orange-soft: #fff3ed;
+  --mango-orange-text: #c2410c;
   --mango-gold: #f4c542;
   --mango-gold-warm: #e4b022;
-  --mango-gold-soft: #fdf2cf;
-  --cream: #f8f1e0;
-  --cream-light: #fcf9f2;
+  --mango-gold-soft: #fef7db;
+  --cream: #fffdf4;
+  --cream-light: #ffffff;
+  --cream-warm: #fff8ee;
   --surface-white: #ffffff;
 
-  /* Ink & Hairline Borders */
-  --ink-primary: #1a2c1f;
-  --ink-secondary: #4a5e4f;
-  --ink-muted: #6c7d70;
-  --border-warm: rgba(23, 75, 43, 0.1);
-  --border-strong: rgba(23, 75, 43, 0.18);
-  --border-gold: rgba(244, 197, 66, 0.45);
+  /* Crisp Ink & Hairline Borders */
+  --ink-primary: #1e2420;
+  --ink-secondary: #52525b;
+  --ink-muted: #71717a;
+  --border-warm: #e5e7eb;
+  --border-strong: #d1d5db;
+  --border-gold: rgba(244, 197, 66, 0.55);
 
-  /* Typography */
-  --font-display: 'Newsreader', 'C059', 'Bitstream Charter', Georgia, 'Times New Roman', serif;
-  --font-sans: 'DM Sans', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Modern Clean Typography */
+  --font-display: 'Plus Jakarta Sans', 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif-accent: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
-  /* Layout & Subtle Elevation */
-  --container-max: 1220px;
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
+  /* Layout & Crisp Soft Shadows */
+  --container-max: 1200px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
   --radius-pill: 999px;
-  --shadow-soft: 0 4px 22px -10px rgba(23, 75, 43, 0.08);
-  --shadow-card: 0 14px 36px -18px rgba(23, 75, 43, 0.13);
-  --shadow-elevated: 0 24px 50px -24px rgba(17, 56, 32, 0.16);
-  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-soft: 0 3px 12px 0 rgba(36, 36, 36, 0.06);
+  --shadow-card: 0 10px 28px -8px rgba(24, 24, 27, 0.09);
+  --shadow-elevated: 0 24px 48px -18px rgba(17, 24, 39, 0.16);
+  --transition-base: 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }

@@ -2,47 +2,10 @@
 
 <app-stats-ledger />
 
-<!-- About Preview -->
+<app-seasonal-spotlight />
+
+<!-- Featured Mangoes ("Popular Varieties" — placed high for instant product discovery) -->
 <section class="section section-alt">
-  <div class="container split-grid">
-    <div class="split-media">
-      <img
-        [src]="aboutPreview().image"
-        [alt]="aboutPreview().imageAlt"
-        loading="lazy"
-        width="1152"
-        height="864"
-      />
-    </div>
-
-    <div class="split-content">
-      <span class="eyebrow">{{ aboutPreview().eyebrow }}</span>
-      <h2>{{ aboutPreview().heading }}</h2>
-      <p class="split-desc">{{ aboutPreview().description }}</p>
-
-      <div class="highlights-list">
-        @for (item of aboutPreview().highlights; track item.title; let i = $index) {
-          <div class="highlight-item">
-            <span class="highlight-index tabular" aria-hidden="true">0{{ i + 1 }}</span>
-            <div>
-              <h3>{{ item.title }}</h3>
-              <p>{{ item.description }}</p>
-            </div>
-          </div>
-        }
-      </div>
-
-      <div class="split-cta btn-group">
-        <a routerLink="/about" class="btn btn-primary">
-          {{ aboutPreview().ctaLabel }}
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Featured Mangoes -->
-<section class="section">
   <div class="container">
     <div class="catalog-head">
       <div class="section-header">
@@ -78,7 +41,46 @@
   </div>
 </section>
 
-<!-- Farming Practices & Orchard Teaser -->
+<!-- Farming Practices & Orchard Story -->
+<section class="section">
+  <div class="container split-grid">
+    <div class="split-media">
+      <img
+        [src]="aboutPreview().image"
+        [alt]="aboutPreview().imageAlt"
+        loading="lazy"
+        width="1152"
+        height="864"
+      />
+    </div>
+
+    <div class="split-content">
+      <span class="eyebrow">{{ aboutPreview().eyebrow }}</span>
+      <h2>{{ aboutPreview().heading }}</h2>
+      <p class="split-desc">{{ aboutPreview().description }}</p>
+
+      <div class="highlights-list">
+        @for (item of aboutPreview().highlights; track item.title; let i = $index) {
+          <div class="highlight-item">
+            <span class="highlight-check" aria-hidden="true">✓</span>
+            <div>
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.description }}</p>
+            </div>
+          </div>
+        }
+      </div>
+
+      <div class="split-cta btn-group">
+        <a routerLink="/about" class="btn btn-primary">
+          {{ aboutPreview().ctaLabel }} →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Harvesting & Supply Highlights -->
 <section class="section section-alt">
   <div class="container split-grid">
     <div class="split-content">
@@ -114,21 +116,25 @@
   </div>
 </section>
 
-<!-- Bulk & Wholesale CTA -->
-<section class="section section-forest">
-  <div class="container bulk-banner">
-    <div class="bulk-copy">
-      <span class="eyebrow">{{ bulkBanner().eyebrow }}</span>
-      <h2>{{ bulkBanner().heading }}</h2>
-      <p>{{ bulkBanner().description }}</p>
-    </div>
-    <div class="bulk-actions btn-group">
-      <a routerLink="/bulk-orders" class="btn btn-primary">
-        {{ bulkBanner().ctaPrimary }}
-      </a>
-      <a routerLink="/contact" class="btn btn-outline">
-        {{ bulkBanner().ctaSecondary }}
-      </a>
+<!-- Rounded Modern Orchard CTA Banner (srcmango.in inspired) -->
+<section class="banner-section">
+  <div class="container">
+    <div class="bulk-banner-card">
+      <div class="bulk-copy">
+        <span class="eyebrow">{{ bulkBanner().eyebrow }}</span>
+        <h2>{{ bulkBanner().heading }}</h2>
+        <p>{{ bulkBanner().description }}</p>
+      </div>
+      <div class="bulk-actions btn-group">
+        <a routerLink="/bulk-orders" class="btn btn-primary">
+          {{ bulkBanner().ctaPrimary }} →
+        </a>
+        <a routerLink="/contact" class="btn btn-outline">
+          {{ bulkBanner().ctaSecondary }}
+        </a>
+      </div>
     </div>
   </div>
 </section>
+
+<app-testimonials-strip />

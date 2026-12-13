@@ -1,3 +1,24 @@
+export interface SpotlightCard {
+  id: string;
+  kicker: string;
+  title: string;
+  subtitle: string;
+  ctaLabel: string;
+  route: string;
+  queryVariety?: string;
+  image: string;
+  imageAlt: string;
+  tone: 'peach' | 'gold' | 'mint';
+}
+
+export interface BuyerTestimonial {
+  id: string;
+  quote: string;
+  author: string;
+  role: string;
+  rating: number;
+}
+
 export interface HomePageContent {
   metaTitle: string;
   metaDescription: string;
@@ -15,6 +36,7 @@ export interface HomePageContent {
   };
   statsHeading: string;
   statsSubheading: string;
+  spotlights?: SpotlightCard[];
   aboutPreview: {
     eyebrow: string;
     heading: string;
@@ -40,6 +62,12 @@ export interface HomePageContent {
     points: string[];
     ctaPrimary: string;
     ctaSecondary: string;
+  };
+  testimonials?: {
+    eyebrow: string;
+    heading: string;
+    subheading: string;
+    items: BuyerTestimonial[];
   };
   bulkBanner: {
     eyebrow: string;

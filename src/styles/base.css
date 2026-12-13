@@ -7,16 +7,16 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  background-color: var(--cream-light);
+  background-color: var(--surface-white);
   color: var(--ink-primary);
 }
 
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background-color: var(--cream-light);
+  background-color: var(--surface-white);
   color: var(--ink-primary);
-  line-height: 1.7;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
@@ -27,18 +27,18 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  font-weight: 400;
-  color: var(--forest-green);
-  line-height: 1.12;
-  letter-spacing: -0.028em;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
   text-wrap: balance;
   margin: 0;
 }
 
 h3,
 h4 {
-  font-weight: 500;
-  letter-spacing: -0.018em;
+  font-weight: 600;
+  letter-spacing: -0.015em;
 }
 
 p {
@@ -69,11 +69,11 @@ input,
 select,
 textarea {
   touch-action: manipulation;
-  -webkit-tap-highlight-color: rgba(23, 75, 43, 0.08);
+  -webkit-tap-highlight-color: rgba(200, 66, 8, 0.08);
 }
 
 :focus-visible {
-  outline: 2px solid var(--forest-green);
+  outline: 2px solid var(--mango-orange);
   outline-offset: 3px;
 }
 
@@ -82,10 +82,10 @@ textarea {
   top: -100px;
   left: 1rem;
   z-index: 2000;
-  background: var(--forest-green);
-  color: var(--cream-light);
+  background: var(--mango-orange);
+  color: var(--surface-white);
   padding: 0.7rem 1.2rem;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   font-weight: 600;
   text-decoration: none;
   transition: top 150ms ease;

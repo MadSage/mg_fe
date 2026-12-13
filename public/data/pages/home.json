@@ -2,19 +2,56 @@
   "metaTitle": "SRS Mango Business | Pesticide-Free Mangoes Direct From Farm to Home",
   "metaDescription": "SRS Mango Business by S. Fareed Baba — Over 50 years and 2 generations cultivating 250 acres of pesticide-free mangoes in Narevaripalli, Gudur, Kothapeta, V Kota. Direct pan-India delivery (min. 8 kg).",
   "hero": {
-    "eyebrow": "Narevaripalli, Gudur · Kothapeta, V Kota",
+    "eyebrow": "100% Natural · Direct From Narevaripalli",
     "heading": "Naturally Grown. Direct From Farm to Home.",
-    "subheading": "Over 50 years and two generations cultivating 250 acres without pesticides or middlemen. Handpicked mangoes delivered directly across India from 8 kg upward.",
+    "subheading": "Over 50 years and two generations cultivating 250 acres without pesticides or middlemen. Handpicked mangoes delivered across India from 8 kg upward.",
     "primaryCta": "Explore Our Mangoes",
     "secondaryCta": "Enquire on WhatsApp",
     "image": "images/hero-orchard.jpg",
     "imageAlt": "Warm morning sunrise across SRS Mango Business orchards in Narevaripalli with crates of freshly harvested mangoes",
     "floatingBadgeTitle": "Over 50 Years · 2 Generations",
-    "floatingBadgeSubtitle": "Zero Pesticides · Direct Pan-India Delivery",
+    "floatingBadgeSubtitle": "Zero Pesticides · Across India Delivery",
     "whatsappGreeting": "Hello SRS Mango Business! I would like to enquire about naturally grown pesticide-free mangoes from your Narevaripalli farm."
   },
   "statsHeading": "250 Acres Rooted in Two Generations",
-  "statsSubheading": "More than 50 years of traditional natural farming, zero pesticides, and honest farm-to-home supply.",
+  "statsSubheading": "Over 50 years of natural orchard management, zero pesticides, and honest farm-to-home supply.",
+  "spotlights": [
+    {
+      "id": "spot-banganapalli",
+      "kicker": "Harvest Classic",
+      "title": "Banganapalli (Safeda)",
+      "subtitle": "Golden, fibreless and tree-sweet · ₹120/kg",
+      "ctaLabel": "Order Variety",
+      "route": "/mangoes",
+      "queryVariety": "banganapalli",
+      "image": "images/mango-banganapalli.jpg",
+      "imageAlt": "Fresh golden Banganapalli mangoes",
+      "tone": "peach"
+    },
+    {
+      "id": "spot-himayat",
+      "kicker": "Royal Heirloom",
+      "title": "Himayat & Alphonso",
+      "subtitle": "Rich aromatic pulp & festive gifting packs",
+      "ctaLabel": "View Selection",
+      "route": "/mangoes",
+      "queryVariety": "himayat",
+      "image": "images/mango-himayat.jpg",
+      "imageAlt": "Aromatic Himayat and Alphonso mangoes",
+      "tone": "gold"
+    },
+    {
+      "id": "spot-wholesale",
+      "kicker": "Direct Farm Rates",
+      "title": "Bulk Orders Available",
+      "subtitle": "Home boxes from 8 kg, retail & export crates",
+      "ctaLabel": "Request Quote",
+      "route": "/bulk-orders",
+      "image": "images/orchard-packing.jpg",
+      "imageAlt": "Hay-lined farm packing boxes ready for dispatch",
+      "tone": "mint"
+    }
+  ],
   "aboutPreview": {
     "eyebrow": "Our Heritage",
     "heading": "Fifty Years of Natural Orchard Care Without Middlemen",
@@ -38,7 +75,7 @@
     ]
   },
   "featuredMangoes": {
-    "eyebrow": "Naturally Grown Harvest",
+    "eyebrow": "Popular Varieties",
     "heading": "Seven Classic & Heirloom Mango Varieties",
     "subheading": "From Banganapalli, Himayat, Alphonso, and Neelam to regional treasures Rasalu, Mallika, and Chakkara Gutli — minimum order 8 kg.",
     "heirloomHeading": "Traditional Heirlooms — Rasalu, Mallika & Chakkara Gutli",
@@ -57,6 +94,34 @@
     ],
     "ctaPrimary": "Explore Farming Practices",
     "ctaSecondary": "Tour Our Orchards"
+  },
+  "testimonials": {
+    "eyebrow": "Buyer Stories",
+    "heading": "What Homes & Trade Buyers Say",
+    "subheading": "Sample feedback representing families, supermarkets, and hospitality kitchens ordering directly from Narevaripalli.",
+    "items": [
+      {
+        "id": "rev-1",
+        "quote": "The 8 kg Banganapalli box arrived naturally aromatic with clean hay cushioning. Every mango ripened evenly without chemicals.",
+        "author": "Ravi Kumar",
+        "role": "Family Buyer · Tirupati",
+        "rating": 5
+      },
+      {
+        "id": "rev-2",
+        "quote": "Consistent grading and direct-from-orchard rates help our supermarket counters move weekly loads with almost zero wastage.",
+        "author": "Suresh Traders",
+        "role": "Wholesale Partner · Bengaluru",
+        "rating": 5
+      },
+      {
+        "id": "rev-3",
+        "quote": "The Himayat and Rasalu flavor is unmatched — genuine heirloom aroma straight from two-generation growers.",
+        "author": "Priya Nair",
+        "role": "Hospitality Chef · Chennai",
+        "rating": 5
+      }
+    ]
   },
   "bulkBanner": {
     "eyebrow": "Homes · Retailers · Hotels · Export",

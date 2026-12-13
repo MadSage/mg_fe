@@ -1,9 +1,17 @@
+:host {
+  display: block;
+}
+
 .board-header {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
   gap: 1.25rem;
+}
+
+.board-header .section-header {
+  margin-bottom: 0;
 }
 
 .board-stats {
@@ -28,8 +36,8 @@
 .mini-stat strong {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 500;
-  color: var(--forest-green);
+  font-weight: 700;
+  color: var(--ink-primary);
 }
 
 .board-controls {
@@ -96,7 +104,9 @@ tbody tr:hover {
 }
 
 .segment-pill.wholesale {
-  background: var(--mango-gold-soft);
+  background: var(--mango-orange-soft);
+  color: var(--mango-orange-text);
+  border-color: rgba(200, 66, 8, 0.2);
 }
 
 .status-select {
@@ -146,13 +156,19 @@ tbody tr:hover {
     gap: 0.75rem;
     padding: 0.42rem 0;
     border-bottom: 0;
+    text-align: right;
   }
 
   tbody td.customer-td {
     display: block;
+    text-align: left;
     padding-bottom: 0.65rem;
     margin-bottom: 0.45rem;
     border-bottom: 1px solid var(--border-warm);
+  }
+
+  tbody td:last-child {
+    padding-top: 0.6rem;
   }
 
   tbody td:not(.customer-td)::before {
@@ -171,6 +187,15 @@ tbody tr:hover {
 }
 
 @media (max-width: 640px) {
+  .board-header {
+    gap: 1rem;
+  }
+
+  .board-controls {
+    margin-top: 1.15rem;
+    margin-bottom: 1rem;
+  }
+
   .board-stats {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

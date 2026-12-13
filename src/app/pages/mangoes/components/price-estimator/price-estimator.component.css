@@ -1,3 +1,7 @@
+:host {
+  display: block;
+}
+
 .estimator-card {
   display: grid;
   grid-template-columns: 1.25fr 0.95fr;
@@ -32,7 +36,7 @@
 }
 
 .estimator-summary {
-  background: linear-gradient(165deg, var(--cream-light) 0%, var(--cream) 100%);
+  background: linear-gradient(165deg, var(--cream) 0%, var(--leaf-green-soft) 100%);
   color: var(--ink-primary);
   border-left: 1px solid var(--border-warm);
   padding: clamp(1.75rem, 3.8vw, 2.8rem);
@@ -42,18 +46,18 @@
 }
 
 .summary-eyebrow {
-  color: var(--leaf-green);
-  font-weight: 600;
+  color: var(--mango-orange-text);
+  font-weight: 700;
   font-size: 0.74rem;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
 }
 
 .summary-total {
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 4.2vw, 3.35rem);
-  font-weight: 400;
-  color: var(--forest-green);
+  font-weight: 700;
+  color: var(--leaf-green);
   margin-top: 0.45rem;
   line-height: 1.05;
 }
@@ -95,7 +99,16 @@
     padding: 1.35rem;
   }
 
+  .calc-controls {
+    margin-top: 1.2rem;
+    gap: 1rem;
+  }
+
   .summary-total {
     font-size: clamp(2.1rem, 8.8vw, 2.65rem);
+  }
+
+  .summary-actions {
+    margin-top: 1.25rem;
   }
 }

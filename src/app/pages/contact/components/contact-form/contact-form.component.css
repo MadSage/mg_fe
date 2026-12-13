@@ -35,6 +35,18 @@
     padding: 1.3rem;
   }
 
+  .panel-sub {
+    margin-bottom: 1.1rem;
+  }
+
+  .form-fields {
+    gap: 0.85rem;
+  }
+
+  .form-actions {
+    margin-top: 1.15rem;
+  }
+
   .form-actions .btn {
     width: 100%;
   }

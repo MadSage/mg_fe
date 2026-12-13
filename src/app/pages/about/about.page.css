@@ -121,9 +121,9 @@
 
 .milestone-year {
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.9rem;
-  color: var(--leaf-green);
+  font-weight: 700;
+  font-size: 1.75rem;
+  color: var(--mango-orange-text);
   line-height: 1.05;
 }
 
@@ -145,7 +145,7 @@
 
 .pillar-card {
   padding: 1.85rem;
-  border-top: 2px solid var(--mango-gold-warm);
+  border-top: 3px solid var(--mango-orange-bright);
 }
 
 .pillar-card h3 {
@@ -178,6 +178,10 @@
     grid-template-columns: 1fr;
   }
 
+  .story-actions {
+    margin-top: 1.35rem;
+  }
+
   .story-actions .btn {
     width: 100%;
   }
@@ -199,6 +203,22 @@
 
   .profile-value {
     text-align: left;
+  }
+
+  .profile-disclaimer {
+    margin-top: 1.1rem;
+  }
+
+  .milestones-grid {
+    gap: 1.35rem;
+  }
+
+  .milestone-card {
+    padding-top: 1.05rem;
+  }
+
+  .pillars-grid {
+    gap: 1rem;
   }
 
   .pillar-card {

@@ -1,20 +1,47 @@
-<section class="section">
+<section class="stats-section">
   <div class="container">
-    <div class="section-header centered">
-      <span class="eyebrow">{{ brand().locationShort }}</span>
-      <h2>{{ home().statsHeading }}</h2>
-      <p>{{ home().statsSubheading }}</p>
-    </div>
-
-    <div class="stats-strip card-surface">
-      @for (stat of stats(); track stat.id) {
-        <div class="stat-cell">
-          <div class="stat-value tabular">
-            <app-animated-counter [target]="stat.target" [suffix]="stat.suffix" />
+    <div class="stats-strip">
+      @for (stat of stats(); track stat.id; let i = $index) {
+        <article class="stat-cell card-surface">
+          <div class="stat-icon" [attr.data-tone]="i % 2 === 0 ? 'orange' : 'green'" aria-hidden="true">
+            @switch (i) {
+              @case (0) {
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+              }
+              @case (1) {
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              }
+              @case (2) {
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="8" width="18" height="12" rx="2" />
+                  <path d="M7 8V6a5 5 0 0 1 10 0v2" />
+                </svg>
+              }
+              @default {
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 7h11v10H3z" />
+                  <path d="M14 10h4l3 3v4h-7" />
+                  <circle cx="7.5" cy="18.5" r="1.5" />
+                  <circle cx="17.5" cy="18.5" r="1.5" />
+                </svg>
+              }
+            }
           </div>
-          <div class="stat-label">{{ stat.label }}</div>
-          <p class="stat-detail">{{ stat.detail }}</p>
-        </div>
+
+          <div class="stat-body">
+            <div class="stat-value tabular">
+              <app-animated-counter [target]="stat.target" [suffix]="stat.suffix" />
+            </div>
+            <div class="stat-label">{{ stat.label }}</div>
+            <p class="stat-detail">{{ stat.detail }}</p>
+          </div>
+        </article>
       }
     </div>
   </div>

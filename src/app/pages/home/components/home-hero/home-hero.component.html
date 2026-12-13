@@ -1,45 +1,49 @@
 <section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow">{{ hero().eyebrow }}</span>
-      <h1>{{ hero().heading }}</h1>
-      <p class="hero-sub">{{ hero().subheading }}</p>
+  <div class="container">
+    <div class="hero-card">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">{{ hero().eyebrow }}</span>
+          <h1>{{ hero().heading }}</h1>
+          <p class="hero-sub">{{ hero().subheading }}</p>
 
-      <p class="hero-tagline">
-        <strong class="tagline-serif">{{ brand().tagline }}</strong>
-        <span>{{ brand().subTagline }}</span>
-      </p>
+          <p class="hero-tagline">
+            <strong class="tagline-serif">{{ brand().tagline }}</strong>
+            <span>{{ brand().subTagline }}</span>
+          </p>
 
-      <div class="hero-actions btn-group">
-        <a routerLink="/mangoes" class="btn btn-primary">
-          {{ hero().primaryCta }}
-        </a>
-        <a
-          [href]="heroWhatsappUrl()"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-outline"
-        >
-          {{ hero().secondaryCta }}
-        </a>
-      </div>
-    </div>
+          <div class="hero-actions btn-group">
+            <a routerLink="/mangoes" class="btn btn-primary">
+              {{ hero().primaryCta }} →
+            </a>
+            <a
+              [href]="heroWhatsappUrl()"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              {{ hero().secondaryCta }}
+            </a>
+          </div>
+        </div>
 
-    <div class="hero-visual">
-      <div class="hero-frame">
-        <img
-          [src]="hero().image"
-          [alt]="hero().imageAlt"
-          width="1344"
-          height="756"
-          fetchpriority="high"
-        />
-      </div>
-      <div class="hero-colophon card-surface">
-        <app-brand-seal variant="crest" [size]="50" />
-        <div>
-          <p class="badge-title">{{ hero().floatingBadgeTitle }}</p>
-          <p class="badge-sub">{{ hero().floatingBadgeSubtitle }}</p>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img
+              [src]="hero().image"
+              [alt]="hero().imageAlt"
+              width="1344"
+              height="756"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-colophon card-surface">
+            <app-brand-seal variant="crest" [size]="48" />
+            <div>
+              <p class="badge-title">{{ hero().floatingBadgeTitle }}</p>
+              <p class="badge-sub">{{ hero().floatingBadgeSubtitle }}</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>

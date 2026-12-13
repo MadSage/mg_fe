@@ -60,10 +60,10 @@
 
 .loc-note {
   font-size: 0.7rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--leaf-green);
+  letter-spacing: 0.1em;
+  color: var(--mango-orange-text);
 }
 
 .photo-meta h3 {
@@ -110,10 +110,10 @@
 
 .vid-cat {
   font-size: 0.71rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--leaf-green);
+  letter-spacing: 0.1em;
+  color: var(--mango-orange-text);
 }
 
 .video-body h3 {
@@ -143,7 +143,12 @@
 
 @media (max-width: 640px) {
   .gallery-head {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .photo-grid,
+  .videos-grid {
+    gap: 1.1rem;
   }
 
   .videos-grid {
