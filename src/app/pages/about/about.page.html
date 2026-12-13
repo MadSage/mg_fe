@@ -1,0 +1,111 @@
+<app-page-banner
+  [eyebrow]="about().eyebrow"
+  [heading]="about().heading"
+  [lead]="about().lead"
+  [currentLabel]="navLabel()"
+/>
+
+<!-- Farm Story -->
+<section class="section">
+  <div class="container story-grid">
+    <div class="story-copy">
+      <span class="eyebrow">{{ brand().established }} · {{ brand().locationShort }}</span>
+      <h2>{{ about().storyHeading }}</h2>
+
+      <div class="story-paragraphs">
+        @for (para of about().storyParagraphs; track para) {
+          <p>{{ para }}</p>
+        }
+      </div>
+
+      <div class="story-actions">
+        <a routerLink="/mangoes" class="btn btn-primary">{{ ui().exploreMangoes }}</a>
+        <a routerLink="/farming-practices" class="btn btn-outline">
+          {{ home().practicesTeaser.ctaPrimary }}
+        </a>
+      </div>
+    </div>
+
+    <div class="story-visual">
+      <div class="story-photo-card">
+        <img
+          [src]="about().storyImage"
+          [alt]="about().storyImageAlt"
+          loading="lazy"
+          width="1152"
+          height="864"
+        />
+      </div>
+      <div class="story-colophon card-surface">
+        <app-brand-seal variant="crest" [size]="74" />
+        <div>
+          <p class="colophon-title">{{ brand().name }}</p>
+          <p class="colophon-motto">{{ brand().sealMotto }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Farm Profile Specification Ledger -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ brand().name }}</span>
+      <h2>{{ about().profileHeading }}</h2>
+      <p>{{ about().profileSubheading }}</p>
+    </div>
+
+    <div class="profile-ledger card-surface">
+      @for (field of about().farmProfile; track field.label) {
+        <div class="profile-item">
+          <span class="profile-label">{{ field.label }}</span>
+          <span class="profile-value">{{ field.value }}</span>
+        </div>
+      }
+    </div>
+
+    <div class="profile-disclaimer">
+      <span class="demo-note">{{ about().profileDisclaimer }}</span>
+    </div>
+  </div>
+</section>
+
+<!-- Milestones -->
+<section class="section">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="eyebrow">{{ brand().sealMotto }}</span>
+      <h2>{{ about().milestonesHeading }}</h2>
+    </div>
+
+    <div class="milestones-grid">
+      @for (milestone of about().milestones; track milestone.year) {
+        <article class="milestone-card">
+          <span class="milestone-year tabular">{{ milestone.year }}</span>
+          <h3>{{ milestone.title }}</h3>
+          <p>{{ milestone.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Orchard Pillars -->
+<section class="section section-forest">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="eyebrow">{{ brand().name }}</span>
+      <h2>{{ about().pillarsHeading }}</h2>
+    </div>
+
+    <div class="pillars-grid">
+      @for (pillar of about().pillars; track pillar.title) {
+        <article class="pillar-card card-surface">
+          <h3>{{ pillar.title }}</h3>
+          <p>{{ pillar.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

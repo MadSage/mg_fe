@@ -1,8 +1,7 @@
-import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { SiteContentService } from './core/services/site-content.service';
-import { SiteFooterComponent } from './shared/components/site-footer/site-footer.component';
-import { SiteHeaderComponent } from './shared/components/site-header/site-header.component';
+import { SiteContentService } from '@core';
+import { SiteFooterComponent, SiteHeaderComponent } from '@shared';
 
 @Component({
   imports: [RouterOutlet, SiteHeaderComponent, SiteFooterComponent],
@@ -13,5 +12,5 @@ import { SiteHeaderComponent } from './shared/components/site-header/site-header
 })
 export class App {
   private readonly contentService = inject(SiteContentService);
-  protected readonly ui = computed(() => this.contentService.content().ui);
+  protected readonly ui = this.contentService.ui;
 }

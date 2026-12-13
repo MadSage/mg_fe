@@ -1,0 +1,134 @@
+<app-home-hero />
+
+<app-stats-ledger />
+
+<!-- About Preview -->
+<section class="section section-alt">
+  <div class="container split-grid">
+    <div class="split-media">
+      <img
+        [src]="aboutPreview().image"
+        [alt]="aboutPreview().imageAlt"
+        loading="lazy"
+        width="1152"
+        height="864"
+      />
+    </div>
+
+    <div class="split-content">
+      <span class="eyebrow">{{ aboutPreview().eyebrow }}</span>
+      <h2>{{ aboutPreview().heading }}</h2>
+      <p class="split-desc">{{ aboutPreview().description }}</p>
+
+      <div class="highlights-list">
+        @for (item of aboutPreview().highlights; track item.title; let i = $index) {
+          <div class="highlight-item">
+            <span class="highlight-index tabular" aria-hidden="true">0{{ i + 1 }}</span>
+            <div>
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.description }}</p>
+            </div>
+          </div>
+        }
+      </div>
+
+      <div class="split-cta btn-group">
+        <a routerLink="/about" class="btn btn-primary">
+          {{ aboutPreview().ctaLabel }}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Mangoes -->
+<section class="section">
+  <div class="container">
+    <div class="catalog-head">
+      <div class="section-header">
+        <span class="eyebrow">{{ featured().eyebrow }}</span>
+        <h2>{{ featured().heading }}</h2>
+        <p>{{ featured().subheading }}</p>
+      </div>
+      <a routerLink="/mangoes" class="btn-link">
+        {{ featured().viewAllLabel }} →
+      </a>
+    </div>
+
+    <div class="varieties-grid">
+      @for (variety of primaryVarieties(); track variety.id) {
+        <app-variety-card [variety]="variety" />
+      }
+    </div>
+
+    @if (specialtyVarieties().length > 0) {
+      <div class="heirloom-subhead">
+        <span class="eyebrow">{{ featured().heirloomHeading || 'Traditional Andhra Cultivars' }}</span>
+      </div>
+      <div class="varieties-grid trio">
+        @for (variety of specialtyVarieties(); track variety.id) {
+          <app-variety-card [variety]="variety" />
+        }
+      </div>
+    }
+
+    <div class="note-row">
+      <span class="demo-note">{{ ui().demoPricesNote }}</span>
+    </div>
+  </div>
+</section>
+
+<!-- Farming Practices & Orchard Teaser -->
+<section class="section section-alt">
+  <div class="container split-grid">
+    <div class="split-content">
+      <span class="eyebrow">{{ practices().eyebrow }}</span>
+      <h2>{{ practices().heading }}</h2>
+      <p class="split-desc">{{ practices().description }}</p>
+
+      <ul class="check-list">
+        @for (point of practices().points; track point) {
+          <li>{{ point }}</li>
+        }
+      </ul>
+
+      <div class="teaser-actions btn-group">
+        <a routerLink="/farming-practices" class="btn btn-primary">
+          {{ practices().ctaPrimary }}
+        </a>
+        <a routerLink="/orchards" class="btn btn-outline">
+          {{ practices().ctaSecondary }}
+        </a>
+      </div>
+    </div>
+
+    <div class="split-media">
+      <img
+        [src]="practices().image"
+        [alt]="practices().imageAlt"
+        loading="lazy"
+        width="1152"
+        height="864"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Bulk & Wholesale CTA -->
+<section class="section section-forest">
+  <div class="container bulk-banner">
+    <div class="bulk-copy">
+      <span class="eyebrow">{{ bulkBanner().eyebrow }}</span>
+      <h2>{{ bulkBanner().heading }}</h2>
+      <p>{{ bulkBanner().description }}</p>
+    </div>
+    <div class="bulk-actions btn-group">
+      <a routerLink="/bulk-orders" class="btn btn-primary">
+        {{ bulkBanner().ctaPrimary }}
+      </a>
+      <a routerLink="/contact" class="btn btn-outline">
+        {{ bulkBanner().ctaSecondary }}
+      </a>
+    </div>
+  </div>
+</section>

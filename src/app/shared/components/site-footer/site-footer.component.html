@@ -1,0 +1,93 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="seal-row">
+        <app-brand-seal variant="crest" [size]="86" />
+        <div>
+          <h3>{{ brand().name }}</h3>
+          <p class="footer-tagline tagline-serif">{{ brand().tagline }}</p>
+          <p class="footer-sub">{{ brand().subTagline }}</p>
+        </div>
+      </div>
+      <p class="footer-summary">{{ footer().summary }}</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>{{ footer().quickLinksTitle }}</h4>
+      <ul>
+        @for (item of nav().items; track item.path) {
+          <li>
+            <a [routerLink]="item.path">{{ item.label }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>{{ footer().varietiesTitle }}</h4>
+      <ul>
+        @for (item of varieties(); track item.id) {
+          <li>
+            <a routerLink="/mangoes" [queryParams]="{ variety: item.id }">
+              <span>{{ item.name }}</span>
+              <span class="variety-rate tabular">{{ item.currency }}{{ item.pricePerKg }}{{ ui().perKg }}</span>
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>{{ footer().contactTitle }}</h4>
+      <dl class="contact-list">
+        <div>
+          <dt>{{ contactLabels().phone }}</dt>
+          <dd><a [href]="contact().phoneHref">{{ contact().phone }}</a></dd>
+        </div>
+        <div>
+          <dt>{{ contactLabels().whatsapp }}</dt>
+          <dd>
+            <a [href]="whatsappUrl()" target="_blank" rel="noopener noreferrer">
+              {{ contact().whatsapp }}
+            </a>
+          </dd>
+        </div>
+        <div>
+          <dt>{{ contactLabels().email }}</dt>
+          <dd><a [href]="'mailto:' + contact().email">{{ contact().email }}</a></dd>
+        </div>
+        @if (contact().proprietor) {
+          <div>
+            <dt>{{ contactLabels().proprietor || 'Proprietor' }}</dt>
+            <dd>{{ contact().proprietor }}</dd>
+          </div>
+        }
+        @if (contact().instagram) {
+          <div>
+            <dt>{{ contactLabels().instagram }}</dt>
+            <dd>{{ contact().instagram }}</dd>
+          </div>
+        }
+        <div>
+          <dt>{{ contactLabels().address }}</dt>
+          <dd>{{ contact().address }}</dd>
+        </div>
+        @if (contact().deliveryCoverage) {
+          <div>
+            <dt>{{ contactLabels().deliveryCoverage || 'Delivery' }}</dt>
+            <dd>{{ contact().deliveryCoverage }}</dd>
+          </div>
+        }
+        <div>
+          <dt>{{ contactLabels().workingHours }}</dt>
+          <dd>{{ contact().workingHours }}</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>{{ footer().copyright }}</p>
+    <p class="demo-disclaimer">{{ footer().demoNotice }}</p>
+  </div>
+</footer>

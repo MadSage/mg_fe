@@ -1,0 +1,16 @@
+<app-page-banner
+  [eyebrow]="bulk().eyebrow"
+  [heading]="bulk().heading"
+  [lead]="bulk().lead"
+  [currentLabel]="navLabel()"
+/>
+
+<!-- Wholesale & Retail Enquiry Form -->
+<section class="section">
+  <app-bulk-enquiry-form [initialVariety]="initialVariety()" [initialQty]="initialQty()" />
+</section>
+
+<!-- Website Enquiry Management Board -->
+<section class="section section-alt">
+  <app-enquiry-board (reset)="onBoardReset()" />
+</section>

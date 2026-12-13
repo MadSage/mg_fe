@@ -1,8 +1,75 @@
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
-import { Injectable, PLATFORM_ID, inject, signal } from '@angular/core';
+import { Injectable, PLATFORM_ID, computed, inject, signal } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
-import defaultSiteContent from '../../../../public/data/site-content.json';
-import { MangoVariety, SiteContent } from '../models/site-content.model';
+import aboutJson from '@data/pages/about.json';
+import bulkOrdersJson from '@data/pages/bulk-orders.json';
+import contactJson from '@data/pages/contact.json';
+import farmingPracticesJson from '@data/pages/farming-practices.json';
+import homeJson from '@data/pages/home.json';
+import mangoesJson from '@data/pages/mangoes.json';
+import orchardsJson from '@data/pages/orchards.json';
+import siteJson from '@data/site.json';
+import varietiesJson from '@data/varieties.json';
+import {
+  AboutPageContent,
+  BulkOrdersPageContent,
+  ContactPageContent,
+  FarmingPracticesPageContent,
+  HomePageContent,
+  MangoVariety,
+  MangoesPageContent,
+  OrchardsPageContent,
+  SiteContent,
+  SiteSharedContent,
+} from '../models';
+
+const RUNTIME_DATA_FILES = [
+  'data/site.json',
+  'data/varieties.json',
+  'data/pages/home.json',
+  'data/pages/about.json',
+  'data/pages/mangoes.json',
+  'data/pages/orchards.json',
+  'data/pages/farming-practices.json',
+  'data/pages/bulk-orders.json',
+  'data/pages/contact.json',
+] as const;
+
+function composeSiteContent(
+  shared: SiteSharedContent,
+  varieties: MangoVariety[],
+  home: HomePageContent,
+  about: AboutPageContent,
+  mangoes: MangoesPageContent,
+  orchards: OrchardsPageContent,
+  farmingPractices: FarmingPracticesPageContent,
+  bulkOrders: BulkOrdersPageContent,
+  contact: ContactPageContent,
+): SiteContent {
+  return {
+    ...shared,
+    varieties,
+    home,
+    about,
+    mangoes,
+    orchards,
+    farmingPractices,
+    bulkOrders,
+    contact,
+  };
+}
+
+const DEFAULT_SITE_CONTENT = composeSiteContent(
+  siteJson as SiteSharedContent,
+  varietiesJson as MangoVariety[],
+  homeJson as HomePageContent,
+  aboutJson as AboutPageContent,
+  mangoesJson as MangoesPageContent,
+  orchardsJson as OrchardsPageContent,
+  farmingPracticesJson as FarmingPracticesPageContent,
+  bulkOrdersJson as BulkOrdersPageContent,
+  contactJson as ContactPageContent,
+);
 
 @Injectable({ providedIn: 'root' })
 export class SiteContentService {
@@ -11,13 +78,21 @@ export class SiteContentService {
   private readonly metaService = inject(Meta);
   private readonly document = inject(DOCUMENT);
 
-  readonly content = signal<SiteContent>(defaultSiteContent as SiteContent);
+  readonly content = signal<SiteContent>(DEFAULT_SITE_CONTENT);
+
+  readonly brand = computed(() => this.content().brand);
+  readonly navigation = computed(() => this.content().navigation);
+  readonly ui = computed(() => this.content().ui);
+  readonly stats = computed(() => this.content().stats);
+  readonly varieties = computed(() => this.content().varieties);
+  readonly contactDetails = computed(() => this.content().contactDetails);
+  readonly footer = computed(() => this.content().footer);
 
   constructor() {
     this.syncRuntimeJson();
   }
 
-  private syncRuntimeJson(): void {
+  private async syncRuntimeJson(): Promise<void> {
     if (!isPlatformBrowser(this.platformId)) {
       return;
     }
@@ -32,17 +107,56 @@ export class SiteContentService {
       return;
     }
 
-    const dataUrl = new URL('data/site-content.json', this.document.baseURI).toString();
-    fetch(dataUrl, { cache: 'no-cache' })
-      .then((response) => (response.ok ? response.json() : null))
-      .then((json: SiteContent | null) => {
-        if (json?.brand?.name && Array.isArray(json.varieties)) {
-          this.content.set(json);
-        }
-      })
-      .catch(() => {
-        // Keep bundled JSON snapshot when offline or during static verification
-      });
+    try {
+      const results = await Promise.all(
+        RUNTIME_DATA_FILES.map(async (file) => {
+          const url = new URL(file, this.document.baseURI).toString();
+          const res = await fetch(url, { cache: 'no-cache' });
+          return res.ok ? res.json() : null;
+        }),
+      );
+
+      if (results.some((part) => part === null)) {
+        return;
+      }
+
+      const [
+        shared,
+        varieties,
+        home,
+        about,
+        mangoes,
+        orchards,
+        farmingPractices,
+        bulkOrders,
+        contact,
+      ] = results;
+
+      if (shared?.brand?.name && Array.isArray(varieties)) {
+        this.content.set(
+          composeSiteContent(
+            shared as SiteSharedContent,
+            varieties as MangoVariety[],
+            home as HomePageContent,
+            about as AboutPageContent,
+            mangoes as MangoesPageContent,
+            orchards as OrchardsPageContent,
+            farmingPractices as FarmingPracticesPageContent,
+            bulkOrders as BulkOrdersPageContent,
+            contact as ContactPageContent,
+          ),
+        );
+      }
+    } catch {
+      // Keep bundled JSON snapshot when offline or during static verification
+    }
+  }
+
+  /** Looks up the navigation label for a route path instead of relying on array order. */
+  navLabel(routePath: string, fallback = ''): string {
+    return (
+      this.navigation().items.find((item) => item.path === routePath)?.label ?? fallback
+    );
   }
 
   buildWhatsappUrl(message?: string): string {

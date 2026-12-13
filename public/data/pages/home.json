@@ -1,0 +1,68 @@
+{
+  "metaTitle": "SRS Mango Business | Pesticide-Free Mangoes Direct From Farm to Home",
+  "metaDescription": "SRS Mango Business by S. Fareed Baba — Over 50 years and 2 generations cultivating 250 acres of pesticide-free mangoes in Narevaripalli, Gudur, Kothapeta, V Kota. Direct pan-India delivery (min. 8 kg).",
+  "hero": {
+    "eyebrow": "Narevaripalli, Gudur · Kothapeta, V Kota",
+    "heading": "Naturally Grown. Direct From Farm to Home.",
+    "subheading": "Over 50 years and two generations cultivating 250 acres without pesticides or middlemen. Handpicked mangoes delivered directly across India from 8 kg upward.",
+    "primaryCta": "Explore Our Mangoes",
+    "secondaryCta": "Enquire on WhatsApp",
+    "image": "images/hero-orchard.jpg",
+    "imageAlt": "Warm morning sunrise across SRS Mango Business orchards in Narevaripalli with crates of freshly harvested mangoes",
+    "floatingBadgeTitle": "Over 50 Years · 2 Generations",
+    "floatingBadgeSubtitle": "Zero Pesticides · Direct Pan-India Delivery",
+    "whatsappGreeting": "Hello SRS Mango Business! I would like to enquire about naturally grown pesticide-free mangoes from your Narevaripalli farm."
+  },
+  "statsHeading": "250 Acres Rooted in Two Generations",
+  "statsSubheading": "More than 50 years of traditional natural farming, zero pesticides, and honest farm-to-home supply.",
+  "aboutPreview": {
+    "eyebrow": "Our Heritage",
+    "heading": "Fifty Years of Natural Orchard Care Without Middlemen",
+    "description": "Led by S. Fareed Baba, SRS Mango Business carries forward more than 50 years of family farming in Narevaripalli, Gudur Mandal. Every mango is grown naturally without pesticides and travels straight from our farm to your doorstep or store.",
+    "ctaLabel": "Explore Farm Profile & Story",
+    "image": "images/orchard-harvest.jpg",
+    "imageAlt": "Orchard workers harvesting mature mangoes carefully in sunlit Narevaripalli groves",
+    "highlights": [
+      {
+        "title": "100% Pesticide-Free Cultivation",
+        "description": "Grown naturally across 250 acres following traditional soil and water care passed down over two generations."
+      },
+      {
+        "title": "Zero Middlemen — Farm to Home",
+        "description": "Direct dispatch from Narevaripalli guarantees genuine orchard freshness and fair pricing for families and traders."
+      },
+      {
+        "title": "Delivered Across India (Min. 8 kg)",
+        "description": "Multiple ordering channels serving individual homes, supermarkets, retail shops, hotels, wholesalers, and export buyers."
+      }
+    ]
+  },
+  "featuredMangoes": {
+    "eyebrow": "Naturally Grown Harvest",
+    "heading": "Seven Classic & Heirloom Mango Varieties",
+    "subheading": "From Banganapalli, Himayat, Alphonso, and Neelam to regional treasures Rasalu, Mallika, and Chakkara Gutli — minimum order 8 kg.",
+    "heirloomHeading": "Traditional Heirlooms — Rasalu, Mallika & Chakkara Gutli",
+    "viewAllLabel": "View All 7 Varieties & Estimator"
+  },
+  "practicesTeaser": {
+    "eyebrow": "Conventional Natural Farming",
+    "heading": "Adequate Water First. Harvest Operations Starting November.",
+    "description": "True fruit flavour starts months before summer. We begin seasonal field work by ensuring adequate orchard water supply and initiate harvesting operations from November with hundreds of skilled local workers.",
+    "image": "images/orchard-packing.jpg",
+    "imageAlt": "Ventilated packing station where graded mangoes are prepared in natural hay beds for farm-to-home dispatch",
+    "points": [
+      "Dedicated initial water supply ensuring healthy blossom set and natural fruit sizing",
+      "Hundreds of experienced agricultural workers engaged across harvest and grading",
+      "Direct retail cartons (8 kg+), supermarket loads, hospitality supply & export packs"
+    ],
+    "ctaPrimary": "Explore Farming Practices",
+    "ctaSecondary": "Tour Our Orchards"
+  },
+  "bulkBanner": {
+    "eyebrow": "Homes · Retailers · Hotels · Export",
+    "heading": "Supplying Families & Commercial Buyers Across India & Abroad",
+    "description": "Whether ordering 8 kg for home, weekly stock for retail shops, supermarkets, hotels and restaurants, or international export lots, reach S. Fareed Baba directly via our enquiry desk or WhatsApp.",
+    "ctaPrimary": "Request Bulk Quote",
+    "ctaSecondary": "Contact Orchard Desk"
+  }
+}

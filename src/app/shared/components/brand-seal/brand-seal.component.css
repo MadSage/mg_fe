@@ -1,0 +1,67 @@
+.seal-crest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 8px 18px rgba(23, 75, 43, 0.08));
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.72rem;
+  text-decoration: none;
+}
+
+.lockup-icon {
+  flex-shrink: 0;
+}
+
+.lockup-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.lockup-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  color: var(--forest-green);
+}
+
+.lockup-sub {
+  font-size: 0.61rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--leaf-green);
+  margin-top: 0.18rem;
+}
+
+.lockup-title.light {
+  color: var(--cream);
+}
+
+.lockup-sub.light {
+  color: var(--mango-gold);
+}
+
+@media (max-width: 480px) {
+  .brand-lockup {
+    gap: 0.55rem;
+  }
+
+  .lockup-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .lockup-title {
+    font-size: 1rem;
+  }
+
+  .lockup-sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.16em;
+  }
+}

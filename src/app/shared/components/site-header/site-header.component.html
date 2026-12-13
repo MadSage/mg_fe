@@ -1,0 +1,81 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a routerLink="/" class="brand-link" (click)="closeMenu()">
+      <app-brand-seal variant="lockup" [size]="40" />
+    </a>
+
+    <app-nav-bar
+      class="desktop-nav-slot"
+      [items]="nav().items"
+      orientation="horizontal"
+      ariaLabel="Primary navigation"
+    />
+
+    <div class="header-actions">
+      <a
+        [href]="whatsappUrl()"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mobile-wa-chip"
+      >
+        {{ nav().whatsappCtaLabel }}
+      </a>
+      <a
+        [href]="whatsappUrl()"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="header-wa desktop-only"
+      >
+        {{ nav().whatsappCtaLabel }}
+      </a>
+      <a [routerLink]="nav().primaryCtaPath" class="btn btn-primary btn-sm desktop-only">
+        {{ nav().primaryCtaLabel }}
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        [attr.aria-expanded]="menuOpen()"
+        [attr.aria-label]="menuOpen() ? ui().closeMenuLabel : ui().openMenuLabel"
+        (click)="toggleMenu()"
+      >
+        <span class="menu-bars" [class.open]="menuOpen()" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  @if (menuOpen()) {
+    <div class="mobile-drawer" role="dialog" aria-label="Mobile navigation">
+      <div class="container">
+        <app-nav-bar
+          [items]="nav().items"
+          orientation="vertical"
+          ariaLabel="Mobile menu links"
+          (navigate)="closeMenu()"
+        />
+        <div class="mobile-ctas">
+          <a
+            [href]="whatsappUrl()"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+            (click)="closeMenu()"
+          >
+            {{ ui().enquireOnWhatsapp }}
+          </a>
+          <a
+            [routerLink]="nav().primaryCtaPath"
+            class="btn btn-primary"
+            (click)="closeMenu()"
+          >
+            {{ nav().primaryCtaLabel }}
+          </a>
+        </div>
+      </div>
+    </div>
+  }
+</header>

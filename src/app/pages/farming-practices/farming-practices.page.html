@@ -1,0 +1,93 @@
+<app-page-banner
+  [eyebrow]="practices().eyebrow"
+  [heading]="practices().heading"
+  [lead]="practices().lead"
+  [currentLabel]="navLabel()"
+/>
+
+<!-- Cultivation & Harvest Steps -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ brand().sealMotto }}</span>
+      <h2>{{ practices().stepsHeading }}</h2>
+      <p>{{ practices().stepsSubheading }}</p>
+    </div>
+
+    <div class="steps-grid">
+      @for (step of practices().steps; track step.stepNumber) {
+        <article class="step-card card-surface">
+          <div class="step-media">
+            <img
+              [src]="step.image"
+              [alt]="step.imageAlt"
+              loading="lazy"
+              width="1152"
+              height="864"
+            />
+          </div>
+          <div class="step-body">
+            <span class="step-season tabular">{{ step.stepNumber }} · {{ step.season }}</span>
+            <h3>{{ step.title }}</h3>
+            <p class="step-desc">{{ step.description }}</p>
+            <p class="step-detail">{{ step.detail }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Seasonal Harvest Calendar -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ brand().locationShort }}</span>
+      <h2>{{ practices().calendarHeading }}</h2>
+      <p>{{ practices().calendarSubheading }}</p>
+    </div>
+
+    <div class="calendar-table card-surface">
+      @for (entry of practices().calendar; track entry.variety) {
+        <div class="calendar-row">
+          <div class="cal-variety">
+            <h3>{{ entry.variety }}</h3>
+            <p>{{ entry.notes }}</p>
+          </div>
+          <div class="cal-months">
+            @for (m of entry.months; track m.month) {
+              <div class="month-cell" [attr.data-status]="m.status">
+                <span class="month-name">{{ m.month }}</span>
+                <span class="month-badge">{{ m.label }}</span>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Orchard Guarantees -->
+<section class="section section-forest">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="eyebrow">{{ brand().name }}</span>
+      <h2>{{ practices().standardsHeading }}</h2>
+    </div>
+
+    <div class="standards-grid">
+      @for (std of practices().standards; track std.title) {
+        <article class="standard-card card-surface">
+          <h3>{{ std.title }}</h3>
+          <p>{{ std.description }}</p>
+        </article>
+      }
+    </div>
+
+    <div class="cta-row">
+      <a routerLink="/mangoes" class="btn btn-primary">{{ ui().exploreMangoes }}</a>
+      <a routerLink="/bulk-orders" class="btn btn-outline">{{ ui().requestBulkQuote }}</a>
+    </div>
+  </div>
+</section>

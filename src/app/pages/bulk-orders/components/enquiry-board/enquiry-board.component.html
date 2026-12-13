@@ -1,0 +1,101 @@
+<div class="container">
+  <div class="board-header">
+    <div class="section-header">
+      <span class="eyebrow">{{ ui().demoBrandBadge }}</span>
+      <h2>{{ mgmt().heading }}</h2>
+      <p>{{ mgmt().subheading }}</p>
+    </div>
+
+    <div class="board-stats">
+      <div class="mini-stat card-surface">
+        <span>Submissions</span>
+        <strong class="tabular">{{ enquiryService.totalCount() }}</strong>
+      </div>
+      <div class="mini-stat card-surface">
+        <span>Total Volume</span>
+        <strong class="tabular">{{ enquiryService.totalKg() | inNumber }} kg</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="board-controls">
+    <app-filter-pills
+      [options]="mgmt().filterOptions"
+      [active]="segmentFilter()"
+      ariaLabel="Filter enquiries by buyer type"
+      (select)="setSegmentFilter($event)"
+    />
+
+    <button type="button" class="btn btn-outline btn-sm" (click)="resetEnquiries()">
+      {{ mgmt().resetDemoLabel }}
+    </button>
+  </div>
+
+  <div class="table-wrap card-surface">
+    @if (filteredEnquiries().length === 0) {
+      <p class="empty-msg">{{ mgmt().emptyState }}</p>
+    } @else {
+      <table>
+        <thead>
+          <tr>
+            <th>{{ mgmt().columns.customer }}</th>
+            <th>{{ mgmt().columns.requirement }}</th>
+            <th>{{ mgmt().columns.quantity }}</th>
+            <th>{{ mgmt().columns.type }}</th>
+            <th>{{ mgmt().columns.status }}</th>
+            <th>{{ mgmt().columns.actions }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (item of filteredEnquiries(); track item.id) {
+            <tr>
+              <td class="customer-td">
+                <div class="customer-cell">
+                  <strong>{{ item.customer }}</strong>
+                  <span>{{ item.city }} · {{ item.createdAt }}</span>
+                  @if (item.notes) {
+                    <small>{{ item.notes }}</small>
+                  }
+                </div>
+              </td>
+              <td [attr.data-label]="mgmt().columns.requirement">{{ item.requirement }}</td>
+              <td [attr.data-label]="mgmt().columns.quantity">
+                <strong class="tabular">{{ item.quantityDisplay }}</strong>
+              </td>
+              <td [attr.data-label]="mgmt().columns.type">
+                <span class="segment-pill" [class.wholesale]="item.buyerType === 'Wholesale'">
+                  {{ item.buyerType }}
+                </span>
+              </td>
+              <td [attr.data-label]="mgmt().columns.status">
+                <select
+                  [value]="item.status"
+                  (change)="updateItemStatus(item.id, $event)"
+                  [attr.aria-label]="'Status for ' + item.customer"
+                  class="status-select"
+                  [attr.data-status]="item.status"
+                >
+                  @for (st of mgmt().statusOptions; track st) {
+                    <option [value]="st">{{ st }}</option>
+                  }
+                </select>
+              </td>
+              <td [attr.data-label]="mgmt().columns.actions">
+                <a
+                  [href]="buildFollowUpWhatsapp(item)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  {{ mgmt().whatsappReplyLabel }}
+                </a>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    }
+  </div>
+
+  <p class="board-footnote">{{ mgmt().demoNote }}</p>
+</div>

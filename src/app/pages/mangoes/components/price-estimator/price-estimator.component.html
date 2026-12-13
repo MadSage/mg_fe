@@ -1,0 +1,78 @@
+<div class="container">
+  <div class="estimator-card card-surface">
+    <div class="estimator-info">
+      <span class="eyebrow">{{ brand().tagline }}</span>
+      <h2>{{ calculator().heading }}</h2>
+      <p>{{ calculator().subheading }}</p>
+
+      <div class="calc-controls">
+        <label class="field">
+          <span>{{ calculator().varietyLabel }}</span>
+          <select [value]="selectedVarietyId()" (change)="onVarietyChange($event)">
+            @for (item of varieties(); track item.id) {
+              <option [value]="item.id">
+                {{ item.name }} ({{ item.currency }}{{ item.pricePerKg }}{{ ui().perKg }})
+              </option>
+            }
+          </select>
+        </label>
+
+        <div class="field">
+          <label for="calc-qty">{{ calculator().quantityLabel }}</label>
+          <div class="qty-row">
+            <input
+              id="calc-qty"
+              type="number"
+              min="8"
+              max="5000"
+              [value]="quantityKg()"
+              (input)="onQtyInput($event)"
+            />
+            <div class="preset-chips">
+              @for (preset of calculator().presetBoxes; track preset) {
+                <button
+                  type="button"
+                  class="preset-chip"
+                  [class.active]="quantityKg() === preset"
+                  (click)="setQuantity(preset)"
+                >
+                  {{ preset }} kg
+                </button>
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="estimator-summary">
+      <span class="summary-eyebrow">{{ selectedVariety().name }}</span>
+      <div class="summary-total tabular">
+        {{ selectedVariety().currency }}{{ estimatedTotal() | inNumber }}
+      </div>
+      <p class="summary-label">{{ calculator().estimatedTotalLabel }}</p>
+      <p class="summary-boxes tabular">
+        {{ quantityKg() }} kg · ~{{ boxCount() }} × {{ selectedVariety().boxWeightKg }} kg boxes
+        ({{ selectedVariety().currency }}{{ selectedVariety().pricePerKg }}{{ ui().perKg }})
+      </p>
+
+      <div class="summary-actions">
+        <a
+          routerLink="/bulk-orders"
+          [queryParams]="{ variety: queryVarietyName(), qty: quantityKg() }"
+          class="btn btn-primary"
+        >
+          {{ calculator().proceedToBulkLabel }}
+        </a>
+        <a
+          [href]="estimatorWhatsappUrl()"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline"
+        >
+          {{ calculator().whatsappOrderLabel }}
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

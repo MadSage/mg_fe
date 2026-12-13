@@ -1,0 +1,136 @@
+<div class="container form-layout">
+  <div class="form-card card-surface">
+    <span class="eyebrow">{{ brand().name }}</span>
+    <h2>{{ formCopy().heading }}</h2>
+    <p class="form-sub">{{ formCopy().subheading }}</p>
+
+    @if (submittedEnquiry(); as saved) {
+      <div class="alert-success" role="status">
+        <strong>{{ formCopy().successTitle }}</strong>
+        <p>
+          {{ formCopy().successMessage }}
+          ({{ saved.customer }} · {{ saved.requirement }} · {{ saved.quantityDisplay }})
+        </p>
+      </div>
+    }
+
+    @if (validationFailed()) {
+      <div class="alert-error" role="alert">
+        {{ formCopy().validationError }}
+      </div>
+    }
+
+    <form [formGroup]="enquiryForm" (ngSubmit)="submitEnquiry()" novalidate>
+      <div class="form-grid">
+        <label class="field">
+          <span>{{ formCopy().customerLabel }} *</span>
+          <input
+            type="text"
+            formControlName="customer"
+            [placeholder]="formCopy().customerPlaceholder"
+          />
+        </label>
+
+        <label class="field">
+          <span>{{ formCopy().phoneLabel }}</span>
+          <input
+            type="tel"
+            formControlName="phone"
+            [placeholder]="formCopy().phonePlaceholder"
+          />
+        </label>
+
+        <label class="field">
+          <span>{{ formCopy().cityLabel }}</span>
+          <input
+            type="text"
+            formControlName="city"
+            [placeholder]="formCopy().cityPlaceholder"
+          />
+        </label>
+
+        <label class="field">
+          <span>{{ formCopy().buyerTypeLabel }}</span>
+          <select formControlName="buyerType">
+            @for (opt of formCopy().buyerTypes; track opt.value) {
+              <option [value]="opt.value">{{ opt.label }}</option>
+            }
+          </select>
+        </label>
+
+        <label class="field">
+          <span>{{ formCopy().varietyLabel }} *</span>
+          <select formControlName="requirement">
+            @for (v of formCopy().varietyOptions; track v) {
+              <option [value]="v">{{ v }}</option>
+            }
+          </select>
+        </label>
+
+        <label class="field">
+          <span>{{ formCopy().quantityLabel }} *</span>
+          <input type="number" min="8" max="50000" formControlName="quantityKg" />
+        </label>
+      </div>
+
+      <div class="preset-chips bulk-presets">
+        @for (preset of formCopy().quantityPresetsKg; track preset) {
+          <button
+            type="button"
+            class="preset-chip"
+            [class.active]="currentQty() === preset"
+            (click)="applyPreset(preset)"
+          >
+            {{ preset | inNumber }} kg
+          </button>
+        }
+      </div>
+
+      <label class="field notes-field">
+        <span>{{ formCopy().notesLabel }}</span>
+        <textarea
+          rows="3"
+          formControlName="notes"
+          [placeholder]="formCopy().notesPlaceholder"
+        ></textarea>
+      </label>
+
+      <div class="estimate-strip">
+        <span>{{ formCopy().estimatedNote }}</span>
+        <strong class="tabular">₹{{ estimatedValue() | inNumber }}</strong>
+      </div>
+
+      <div class="form-actions btn-group">
+        <button type="submit" class="btn btn-primary">
+          {{ formCopy().submitLabel }}
+        </button>
+        <a
+          [href]="formWhatsappUrl()"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline"
+        >
+          {{ formCopy().whatsappSendLabel }}
+        </a>
+      </div>
+    </form>
+  </div>
+
+  <aside class="side-summary">
+    <div class="summary-card card-surface">
+      <span class="eyebrow">{{ brand().locationShort }}</span>
+      <h3>{{ ui().demoPricesNote }}</h3>
+      <div class="rate-list">
+        @for (v of varieties(); track v.id) {
+          <div class="rate-item">
+            <span>{{ v.name }}</span>
+            <strong class="tabular">{{ v.currency }}{{ v.pricePerKg }}{{ ui().perKg }}</strong>
+          </div>
+        }
+      </div>
+      <p class="side-hours">
+        <strong>{{ contactLabels().workingHours }}:</strong> {{ contact().workingHours }}
+      </p>
+    </div>
+  </aside>
+</div>

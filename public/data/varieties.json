@@ -1,0 +1,149 @@
+[
+  {
+    "id": "banganapalli",
+    "name": "Banganapalli (Safeda)",
+    "pricePerKg": 120,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Sweet, juicy, and fibreless classic grown pesticide-free for homes and supermarkets.",
+    "tastingNotes": "Naturally ripened golden sweetness with smooth, fibreless pulp — widely loved by families, retail fruit shops, and hospitality kitchens across India.",
+    "harvestWindow": "Spring – Summer",
+    "originNote": "Narevaripalli natural groves",
+    "badge": "All-India Favourite",
+    "tags": [
+      "Fibreless",
+      "Early-Mid Season",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-banganapalli.jpg",
+    "imageAlt": "Golden-yellow Banganapalli (Safeda) mangoes with fresh mango leaves and sliced fibreless flesh in a cane tray",
+    "referenceUrl": ""
+  },
+  {
+    "id": "himayat",
+    "name": "Himayat (Imam Pasand)",
+    "pricePerKg": 220,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Regal heirloom variety prized for floral perfume and creamy richness.",
+    "tastingNotes": "Plump pesticide-free fruit with whisper-thin skin, silky custard-like flesh, and deeply aromatic sweetness treasured for gifting and fine dining.",
+    "harvestWindow": "Peak Summer",
+    "originNote": "Heritage orchard blocks",
+    "badge": "Heirloom Reserve",
+    "tags": [
+      "Aromatic",
+      "Heirloom",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-himayat.jpg",
+    "imageAlt": "Plump Himayat (Imam Pasand) mangoes with golden-green blush and saffron-gold sliced half on a ceramic platter",
+    "referenceUrl": ""
+  },
+  {
+    "id": "alphonso",
+    "name": "Alphonso",
+    "pricePerKg": 250,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Rich saffron aroma, velvety texture, and naturally grown orchard sweetness.",
+    "tastingNotes": "Vibrant golden-saffron pulp with balanced tang and sweetness — cultivated without pesticides and sorted for retail, hotel, and export orders.",
+    "harvestWindow": "Early – Mid Summer",
+    "originNote": "Gudur sun-exposed slopes",
+    "badge": "Signature Gold",
+    "tags": [
+      "Aromatic",
+      "Early-Mid Season",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-alphonso.jpg",
+    "imageAlt": "Saffron-gold Alphonso mangoes cushioned cleanly in natural paddy hay inside a slatted wooden orchard crate",
+    "referenceUrl": ""
+  },
+  {
+    "id": "neelam",
+    "name": "Neelam",
+    "pricePerKg": 100,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Sweet late-season mango with distinctive lingering aroma.",
+    "tastingNotes": "Bright amber-gold flesh and lively nectar notes extending the fresh farm harvest well into summer for households, traders, and restaurants.",
+    "harvestWindow": "Late Season",
+    "originNote": "Mature Narevaripalli rows",
+    "badge": "Late-Season Classic",
+    "tags": [
+      "Late Season",
+      "Heirloom",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-neelam.jpg",
+    "imageAlt": "Vibrant golden-amber Neelam mangoes arranged in a handwoven bamboo basket lined with glossy green mango leaves",
+    "referenceUrl": ""
+  },
+  {
+    "id": "rasalu",
+    "name": "Rasalu",
+    "pricePerKg": 140,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Briskly juicy traditional Andhra heirloom bursting with sweet golden nectar.",
+    "tastingNotes": "Rich natural juice with intoxicating tropical fragrance — handpicked at true tree maturity on our family land without any chemical sprays.",
+    "harvestWindow": "Peak Summer",
+    "originNote": "Second-generation heirloom trees",
+    "badge": "Andhra Classic",
+    "tags": [
+      "Heirloom",
+      "Aromatic",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-rasalu.jpg",
+    "imageAlt": "Ripe golden-yellow Andhra Rasalu mangoes with warm amber blush and fresh leaves inside a woven cane tray",
+    "referenceUrl": ""
+  },
+  {
+    "id": "mallika",
+    "name": "Mallika",
+    "pricePerKg": 180,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Lush saffron-apricot pulp combining honeyed sweetness and silky fibreless bite.",
+    "tastingNotes": "Long golden fruit celebrated for dense, aromatic flesh and long shelf stability — ideal for direct across-India shipping and export buyers.",
+    "harvestWindow": "Mid – Late Summer",
+    "originNote": "Kothapeta / V Kota red-loam blocks",
+    "badge": "Export Favourite",
+    "tags": [
+      "Fibreless",
+      "Aromatic",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-mallika.jpg",
+    "imageAlt": "Large golden-orange Mallika mangoes with one freshly halved showing smooth vibrant apricot pulp on off-white stoneware",
+    "referenceUrl": ""
+  },
+  {
+    "id": "chakkara-gutli",
+    "name": "Chakkara Gutli",
+    "pricePerKg": 160,
+    "currency": "₹",
+    "unit": "kg",
+    "boxWeightKg": 8,
+    "shortDescription": "Beloved traditional ‘sugar-stone’ cultivar famed for concentrated sugary sweetness.",
+    "tastingNotes": "Small-to-medium plump heirloom mangoes cherished across Andhra Pradesh for pure cane-sugar sweetness around the stone and joyful natural taste.",
+    "harvestWindow": "Peak Season",
+    "originNote": "Heritage family orchard blocks",
+    "badge": "Heritage Sweet",
+    "tags": [
+      "Heirloom",
+      "Early-Mid Season",
+      "Min. 8 kg"
+    ],
+    "image": "images/mango-chakkara-gutli.jpg",
+    "imageAlt": "Heirloom plump golden Chakkara Gutli mangoes nestled in a woven bamboo basket lined with fresh mango leaves",
+    "referenceUrl": ""
+  }
+]

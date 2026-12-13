@@ -1,19 +1,12 @@
 import { isPlatformBrowser } from '@angular/common';
 import { Injectable, PLATFORM_ID, computed, inject, signal } from '@angular/core';
-import { BuyerType, EnquiryItem, EnquiryStatus } from '../models/site-content.model';
+import { BuyerType, EnquiryItem, EnquiryStatus, NewEnquiryInput } from '../models';
+import { formatInNumber } from '../utils/format';
 import { SiteContentService } from './site-content.service';
 
-const STORAGE_KEY = 'sunrise_mango_demo_enquiries_v1';
+export type { NewEnquiryInput };
 
-export interface NewEnquiryInput {
-  customer: string;
-  requirement: string;
-  quantityKg: number;
-  buyerType: BuyerType;
-  phone: string;
-  city: string;
-  notes: string;
-}
+const STORAGE_KEY = 'srs_mango_enquiries_v1';
 
 @Injectable({ providedIn: 'root' })
 export class EnquiryService {
@@ -68,7 +61,7 @@ export class EnquiryService {
       customer: input.customer.trim(),
       requirement: input.requirement.trim(),
       quantityKg,
-      quantityDisplay: `${quantityKg.toLocaleString('en-IN')} kg`,
+      quantityDisplay: `${formatInNumber(quantityKg)} kg`,
       buyerType: input.buyerType,
       phone: input.phone.trim() || this.contentService.content().contactDetails.phone,
       city: input.city.trim() || 'Andhra Pradesh',

@@ -1,0 +1,96 @@
+<app-page-banner
+  [eyebrow]="orchards().eyebrow"
+  [heading]="orchards().heading"
+  [lead]="orchards().lead"
+  [currentLabel]="navLabel()"
+/>
+
+<!-- Farm Photographs Gallery -->
+<section class="section">
+  <div class="container">
+    <div class="gallery-head">
+      <div class="section-header">
+        <span class="eyebrow">{{ brand().locationShort }}</span>
+        <h2>{{ orchards().photosHeading }}</h2>
+        <p>{{ orchards().photosSubheading }}</p>
+      </div>
+
+      <app-filter-pills
+        [options]="orchards().categories"
+        [active]="activeCategory()"
+        ariaLabel="Filter orchard photographs"
+        (select)="setCategory($event)"
+      />
+    </div>
+
+    <div class="photo-grid">
+      @for (photo of filteredPhotos(); track photo.id) {
+        <article class="photo-card card-surface">
+          <button
+            type="button"
+            class="photo-trigger"
+            (click)="openLightbox(photo)"
+            [attr.aria-label]="ui().viewPhoto + ': ' + photo.title"
+          >
+            <img
+              [src]="photo.image"
+              [alt]="photo.imageAlt"
+              loading="lazy"
+              width="1152"
+              height="864"
+            />
+          </button>
+
+          <div class="photo-meta">
+            <span class="loc-note">{{ photo.category }} · {{ photo.locationNote }}</span>
+            <h3>{{ photo.title }}</h3>
+            <p>{{ photo.caption }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Orchard Harvest Videos -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">{{ brand().name }}</span>
+      <h2>{{ orchards().videosHeading }}</h2>
+      <p>{{ orchards().videosSubheading }}</p>
+    </div>
+
+    <div class="videos-grid">
+      @for (vid of orchards().videos; track vid.id) {
+        <article class="video-card card-surface">
+          <div class="video-wrap">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              [poster]="vid.posterUrl"
+              [attr.aria-label]="vid.title"
+            >
+              <source [src]="vid.videoUrl" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="video-body">
+            <span class="vid-cat">{{ vid.category }} · {{ vid.duration }}</span>
+            <h3>{{ vid.title }}</h3>
+            <p>{{ vid.description }}</p>
+
+            <p class="vid-highlights">{{ vid.highlights.join(' · ') }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<app-photo-lightbox
+  [photo]="selectedPhoto()"
+  [closeLabel]="ui().closeModal"
+  (close)="closeLightbox()"
+/>

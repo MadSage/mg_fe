@@ -1,0 +1,59 @@
+<article class="variety-card card-surface">
+  <div class="media-wrap">
+    <img
+      [src]="variety().image"
+      [alt]="variety().imageAlt"
+      loading="lazy"
+      width="800"
+      height="600"
+    />
+  </div>
+
+  <div class="card-body">
+    <span class="variety-kicker">
+      {{ variety().badge }} · {{ variety().harvestWindow }}
+    </span>
+
+    <div class="title-row">
+      <h3>{{ variety().name }}</h3>
+      <span class="price-figure tabular">
+        {{ variety().currency }}{{ variety().pricePerKg }}<small>{{ ui().perKg }}</small>
+      </span>
+    </div>
+
+    <p class="short-desc">{{ variety().shortDescription }}</p>
+
+    @if (showDetails()) {
+      <p class="tasting-notes">{{ variety().tastingNotes }}</p>
+      <div class="meta-grid">
+        <div>
+          <span class="meta-label">{{ labels().packOption }}</span>
+          <span class="meta-value">{{ variety().boxWeightKg }} {{ variety().unit }} ({{ variety().currency }}{{ boxPrice() }})</span>
+        </div>
+        <div>
+          <span class="meta-label">{{ labels().origin }}</span>
+          <span class="meta-value">{{ variety().originNote }}</span>
+        </div>
+      </div>
+      <p class="tags-line">{{ variety().tags.join(' · ') }}</p>
+    }
+
+    <div class="actions-row">
+      <a
+        [href]="whatsappUrl()"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline btn-sm"
+      >
+        {{ labels().enquireVariety }}
+      </a>
+      <a
+        routerLink="/bulk-orders"
+        [queryParams]="{ variety: queryVarietyName() }"
+        class="btn-link"
+      >
+        {{ labels().bulkOrderVariety }} →
+      </a>
+    </div>
+  </div>
+</article>

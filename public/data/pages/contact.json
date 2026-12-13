@@ -1,0 +1,62 @@
+{
+  "metaTitle": "Contact Us | SRS Mango Business",
+  "metaDescription": "Reach S. Fareed Baba at SRS Mango Business directly by phone or WhatsApp (+91 73860 00050) or email (shaikfareed65@gmail.com). Farm at Narevaripalli, Gudur, Kothapeta / V Kota.",
+  "eyebrow": "Zero Middlemen · Direct Orchard Desk",
+  "heading": "Connect With SRS Mango Business",
+  "lead": "Order naturally grown pesticide-free mangoes directly from S. Fareed Baba’s family orchards in Narevaripalli, Gudur — delivering from 8 kg upward across India and for export.",
+  "cardsHeading": "Direct Contact Details",
+  "cardLabels": {
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "proprietor": "Proprietor",
+    "deliveryCoverage": "Delivery Coverage",
+    "address": "Farm Address",
+    "workingHours": "Hours"
+  },
+  "whatsappCardCta": "Message on WhatsApp",
+  "form": {
+    "heading": "Send an Enquiry",
+    "subheading": "Contact us via multiple methods — submit below, email shaikfareed65@gmail.com, call, or start an instant WhatsApp conversation.",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your name or business",
+    "phoneLabel": "Phone or Email",
+    "phonePlaceholder": "+91 73860 00050 or email",
+    "subjectLabel": "Order Type",
+    "subjectPlaceholder": "Home Box (8 kg+), Retail Shop, Supermarket, Hotel, Export",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Share preferred varieties (e.g., Banganapalli, Rasalu, Mallika) and quantity...",
+    "submitLabel": "Record Message",
+    "whatsappSubmitLabel": "Send via WhatsApp",
+    "successTitle": "Message Recorded!",
+    "successMessage": "Thank you for contacting SRS Mango Business. For fastest confirmation from S. Fareed Baba, use Send via WhatsApp or call +91 73860 00050."
+  },
+  "location": {
+    "heading": "Narevaripalli Orchards & Pan-India Reach",
+    "subheading": "250 acres in Narevaripalli, Gudur Mandal, Kothapeta, V Kota — serving local towns, Andhra Pradesh, all across India, and international buyers.",
+    "regionBadge": "Narevaripalli · Gudur · Kothapeta · V Kota",
+    "corridors": [
+      {
+        "city": "Local & Andhra Pradesh",
+        "distance": "Narevaripalli, Gudur",
+        "driveTime": "Same / Next-Day"
+      },
+      {
+        "city": "Across India Delivery",
+        "distance": "Min. 8 kg Cartons",
+        "driveTime": "Direct Dispatch"
+      },
+      {
+        "city": "Commercial & Hospitality",
+        "distance": "Traders, Hotels & Retail",
+        "driveTime": "Scheduled Lots"
+      },
+      {
+        "city": "International Markets",
+        "distance": "Export Buyers",
+        "driveTime": "Graded Lots"
+      }
+    ],
+    "directionsNote": "Farm location: Village Narevaripalli, Mandal Gudur, Kothapeta, V Kota, Andhra Pradesh. Call +91 73860 00050 ahead to coordinate orchard pickups or wholesale loading."
+  }
+}

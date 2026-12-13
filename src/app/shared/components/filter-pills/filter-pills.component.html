@@ -1,0 +1,12 @@
+<div class="filter-pills" role="group" [attr.aria-label]="ariaLabel()">
+  @for (option of options(); track option) {
+    <button
+      type="button"
+      class="filter-btn"
+      [class.active]="active() === option"
+      (click)="select.emit(option)"
+    >
+      {{ option }}
+    </button>
+  }
+</div>

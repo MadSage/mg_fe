@@ -1,0 +1,21 @@
+<section class="section">
+  <div class="container">
+    <div class="section-header centered">
+      <span class="eyebrow">{{ brand().locationShort }}</span>
+      <h2>{{ home().statsHeading }}</h2>
+      <p>{{ home().statsSubheading }}</p>
+    </div>
+
+    <div class="stats-strip card-surface">
+      @for (stat of stats(); track stat.id) {
+        <div class="stat-cell">
+          <div class="stat-value tabular">
+            <app-animated-counter [target]="stat.target" [suffix]="stat.suffix" />
+          </div>
+          <div class="stat-label">{{ stat.label }}</div>
+          <p class="stat-detail">{{ stat.detail }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

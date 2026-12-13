@@ -1,0 +1,32 @@
+<app-page-banner
+  [eyebrow]="mangoes().eyebrow"
+  [heading]="mangoes().heading"
+  [lead]="mangoes().lead"
+  [currentLabel]="navLabel()"
+/>
+
+<section class="section">
+  <div class="container">
+    <div class="toolbar">
+      <app-filter-pills
+        [options]="mangoes().filters"
+        [active]="activeFilter()"
+        ariaLabel="Filter mango varieties"
+        (select)="setFilter($event)"
+      />
+
+      <span class="demo-note">{{ ui().demoPricesNote }}</span>
+    </div>
+
+    <div class="catalog-grid">
+      @for (variety of filteredVarieties(); track variety.id) {
+        <app-variety-card [variety]="variety" [showDetails]="true" />
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Box & Price Estimator -->
+<section class="section section-alt">
+  <app-price-estimator [initialVarietyId]="initialVarietyId()" />
+</section>

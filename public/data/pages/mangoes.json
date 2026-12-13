@@ -1,0 +1,37 @@
+{
+  "metaTitle": "Our Mangoes | SRS Mango Business",
+  "metaDescription": "Explore all 7 naturally grown pesticide-free varieties from SRS Mango Business: Banganapalli, Himayat, Alphonso, Neelam, Rasalu, Mallika & Chakkara Gutli. Min. 8 kg delivery across India.",
+  "eyebrow": "7 Varieties · Minimum Order 8 kg",
+  "heading": "Naturally Grown Orchard Catalogue",
+  "lead": "Pesticide-free mangoes harvested directly from our 250-acre Narevaripalli farm. Select any variety from 8 kg home orders to full commercial consignments.",
+  "filters": [
+    "All",
+    "Fibreless",
+    "Aromatic",
+    "Heirloom",
+    "Late Season"
+  ],
+  "calculator": {
+    "heading": "Order Quantity & Reference Estimator",
+    "subheading": "Minimum order quantity is 8 kg. Calculate indicative reference values and message S. Fareed Baba directly on WhatsApp or via Bulk Orders.",
+    "varietyLabel": "Select Mango Variety",
+    "quantityLabel": "Quantity Required (kg · Min. 8 kg)",
+    "presetBoxes": [
+      8,
+      16,
+      24,
+      50,
+      100
+    ],
+    "estimatedTotalLabel": "Indicative Reference Estimate",
+    "proceedToBulkLabel": "Use in Bulk / Order Form",
+    "whatsappOrderLabel": "Order on WhatsApp"
+  },
+  "varietyLabels": {
+    "harvestWindow": "Harvest Window",
+    "packOption": "Min. Pack Size",
+    "origin": "Farm Block",
+    "enquireVariety": "Enquire on WhatsApp",
+    "bulkOrderVariety": "Request Quote"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "metaTitle": "Orders & Wholesale Enquiries | SRS Mango Business",
+  "metaDescription": "Place retail orders (minimum 8 kg) or request wholesale quotations for supermarkets, traders, hotels, restaurants, and export buyers from SRS Mango Business.",
+  "eyebrow": "Minimum 8 kg · Direct From 250 Acres",
+  "heading": "Orders, Wholesale & Export Desk",
+  "lead": "Serving individual consumers across India alongside wholesale traders, retail shops, supermarkets, hotels and restaurants, and export buyers — with zero middlemen.",
+  "form": {
+    "heading": "Place an Order or Wholesale Enquiry",
+    "subheading": "Minimum order quantity is 8 kg. Choose retail home delivery or commercial wholesale/export and message us directly or log your enquiry below.",
+    "customerLabel": "Your Name / Business Name",
+    "customerPlaceholder": "e.g., Ramesh Reddy, Grand Hotel, or Star Supermarket",
+    "phoneLabel": "Phone / WhatsApp Number",
+    "phonePlaceholder": "+91 73860 00050",
+    "cityLabel": "Delivery City / Market",
+    "cityPlaceholder": "Local Gudur, Andhra Pradesh, Bengaluru, Mumbai, Export...",
+    "buyerTypeLabel": "Buyer Segment",
+    "buyerTypes": [
+      {
+        "value": "Retail",
+        "label": "Individual Home / Small Retail (8 – 49 kg)"
+      },
+      {
+        "value": "Wholesale",
+        "label": "Wholesale, Supermarket, Hotel or Export (50 kg+)"
+      }
+    ],
+    "varietyLabel": "Mango Variety Required",
+    "varietyOptions": [
+      "Banganapalli",
+      "Himayat",
+      "Alphonso",
+      "Neelam",
+      "Rasalu",
+      "Mallika",
+      "Chakkara Gutli",
+      "Mixed varieties"
+    ],
+    "quantityLabel": "Quantity Required (kg · Min. 8 kg)",
+    "quantityPresetsKg": [
+      8,
+      24,
+      100,
+      500,
+      1000
+    ],
+    "notesLabel": "Packing / Market Notes (Optional)",
+    "notesPlaceholder": "e.g., Retail 8 kg home cartons, hotel kitchen grade, or export container specs",
+    "estimatedNote": "Indicative reference total (confirm live price on WhatsApp):",
+    "submitLabel": "Submit Enquiry",
+    "whatsappSendLabel": "Send Quote Request on WhatsApp",
+    "successTitle": "Enquiry Recorded!",
+    "successMessage": "Your enquiry has been added below to the Enquiry Management board. Click Send Quote Request on WhatsApp for fastest confirmation from S. Fareed Baba.",
+    "validationError": "Please enter your name, select a mango variety, and specify at least 8 kg (our minimum order quantity)."
+  },
+  "management": {
+    "heading": "Recent Orders & Enquiry Board",
+    "subheading": "Test tracking, filtering between individual consumers (8 kg+) and wholesale/hospitality/export buyers, and 1-click WhatsApp follow-ups.",
+    "demoNote": "Browser preview storage with sample enquiries representing individual consumers, hotels, supermarkets, and wholesalers. New submissions persist locally until reset.",
+    "filterOptions": [
+      "All",
+      "Retail",
+      "Wholesale"
+    ],
+    "statusOptions": [
+      "New",
+      "Quoted",
+      "Confirmed"
+    ],
+    "resetDemoLabel": "Reset Sample Board",
+    "whatsappReplyLabel": "WhatsApp Reply",
+    "emptyState": "No enquiries match this filter yet.",
+    "columns": {
+      "customer": "Customer",
+      "requirement": "Variety",
+      "quantity": "Quantity",
+      "type": "Segment",
+      "status": "Status",
+      "actions": "Follow-up"
+    }
+  },
+  "sampleEnquiries": [
+    {
+      "id": "enq-1",
+      "customer": "Ravi Kumar (Individual Consumer)",
+      "requirement": "Banganapalli",
+      "quantityKg": 8,
+      "quantityDisplay": "8 kg",
+      "buyerType": "Retail",
+      "phone": "+91 73860 00001",
+      "city": "Hyderabad (Across India Delivery)",
+      "notes": "8 kg minimum order pesticide-free family carton",
+      "status": "New",
+      "createdAt": "Sample Retail Order"
+    },
+    {
+      "id": "enq-2",
+      "customer": "Royal Spice Hotel & Kitchen",
+      "requirement": "Himayat",
+      "quantityKg": 80,
+      "quantityDisplay": "80 kg",
+      "buyerType": "Wholesale",
+      "phone": "+91 73860 00002",
+      "city": "Bengaluru",
+      "notes": "Hotels & restaurants seasonal dessert batch",
+      "status": "Quoted",
+      "createdAt": "Sample Hospitality Enquiry"
+    },
+    {
+      "id": "enq-3",
+      "customer": "GreenBasket Supermarket",
+      "requirement": "Mixed varieties",
+      "quantityKg": 500,
+      "quantityDisplay": "500 kg",
+      "buyerType": "Wholesale",
+      "phone": "+91 73860 00003",
+      "city": "Chennai",
+      "notes": "Banganapalli, Mallika & Rasalu retail store crates",
+      "status": "Confirmed",
+      "createdAt": "Sample Supermarket Load"
+    },
+    {
+      "id": "enq-4",
+      "customer": "Deccan Export Traders",
+      "requirement": "Mallika",
+      "quantityKg": 1200,
+      "quantityDisplay": "1,200 kg",
+      "buyerType": "Wholesale",
+      "phone": "+91 73860 00004",
+      "city": "Visakhapatnam Port (Export Buyers)",
+      "notes": "Pesticide-free export-grade graded consignment",
+      "status": "Quoted",
+      "createdAt": "Sample Export Enquiry"
+    }
+  ]
+}

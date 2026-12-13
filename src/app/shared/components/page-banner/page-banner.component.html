@@ -1,0 +1,13 @@
+<section class="page-banner">
+  <div class="container banner-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a routerLink="/">{{ ui().backToHome }}</a>
+      <span aria-hidden="true">/</span>
+      <span>{{ currentLabel() }}</span>
+    </nav>
+
+    <span class="eyebrow">{{ eyebrow() }}</span>
+    <h1>{{ heading() }}</h1>
+    <p class="banner-lead">{{ lead() }}</p>
+  </div>
+</section>

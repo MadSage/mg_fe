@@ -1,0 +1,66 @@
+<div class="form-panel card-surface">
+  <span class="eyebrow">{{ details().workingHours }}</span>
+  <h2>{{ formCopy().heading }}</h2>
+  <p class="panel-sub">{{ formCopy().subheading }}</p>
+
+  @if (messageSent()) {
+    <div class="alert-success" role="status">
+      <strong>{{ formCopy().successTitle }}</strong>
+      <p>{{ formCopy().successMessage }}</p>
+    </div>
+  }
+
+  <form [formGroup]="contactForm" (ngSubmit)="sendMessage()" novalidate>
+    <div class="form-fields">
+      <label class="field">
+        <span>{{ formCopy().nameLabel }} *</span>
+        <input
+          type="text"
+          formControlName="name"
+          [placeholder]="formCopy().namePlaceholder"
+        />
+      </label>
+
+      <label class="field">
+        <span>{{ formCopy().phoneLabel }} *</span>
+        <input
+          type="text"
+          formControlName="contact"
+          [placeholder]="formCopy().phonePlaceholder"
+        />
+      </label>
+
+      <label class="field">
+        <span>{{ formCopy().subjectLabel }}</span>
+        <input
+          type="text"
+          formControlName="subject"
+          [placeholder]="formCopy().subjectPlaceholder"
+        />
+      </label>
+
+      <label class="field">
+        <span>{{ formCopy().messageLabel }} *</span>
+        <textarea
+          rows="4"
+          formControlName="message"
+          [placeholder]="formCopy().messagePlaceholder"
+        ></textarea>
+      </label>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary" [disabled]="contactForm.invalid">
+        {{ formCopy().submitLabel }}
+      </button>
+      <a
+        [href]="composeWhatsappMessage()"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline"
+      >
+        {{ formCopy().whatsappSubmitLabel }}
+      </a>
+    </div>
+  </form>
+</div>

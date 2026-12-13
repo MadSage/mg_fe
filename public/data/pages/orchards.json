@@ -1,0 +1,163 @@
+{
+  "metaTitle": "Our Orchards | SRS Mango Business",
+  "metaDescription": "Explore 250 acres of naturally grown mango groves in Narevaripalli, Gudur, Kothapeta / V Kota — orchard scenes, harvesting teams, and all 7 varieties.",
+  "eyebrow": "250 Acres · Narevaripalli, Gudur",
+  "heading": "Inside SRS Mango Business Orchards",
+  "lead": "Walk our family farmland tended for over 50 years — from water-nourished groves and hundreds of harvest workers starting in November to direct pan-India packing.",
+  "photosHeading": "Farm & Mango Variety Gallery",
+  "photosSubheading": "Explore photographs across our orchard groves, harvesting crews, natural packing sheds, and all seven mango varieties.",
+  "categories": [
+    "All",
+    "Orchards",
+    "Harvest",
+    "Packing",
+    "Varieties"
+  ],
+  "photos": [
+    {
+      "id": "photo-hero",
+      "title": "Morning Light Across Our 250-Acre Grove",
+      "category": "Orchards",
+      "caption": "Mature pesticide-free canopies stretching across ancestral family blocks in Narevaripalli.",
+      "locationNote": "Narevaripalli Main Block · Gudur",
+      "image": "images/hero-orchard.jpg",
+      "imageAlt": "Sunrise over wide green mango orchard rows and freshly filled crates"
+    },
+    {
+      "id": "photo-harvest",
+      "title": "Handpicked Harvest Operations",
+      "category": "Harvest",
+      "caption": "Starting from November onwards, hundreds of skilled local workers help nurture, inspect, and harvest clean unbruised fruit.",
+      "locationNote": "Gudur Farm Crew",
+      "image": "images/orchard-harvest.jpg",
+      "imageAlt": "Orchard harvesters using traditional netted poles to pick ripe mangoes gently"
+    },
+    {
+      "id": "photo-packing",
+      "title": "Direct Farm-to-Home Packing Shed",
+      "category": "Packing",
+      "caption": "Ventilated cartons starting from 8 kg cushioned in dry straw for safe delivery across India without middlemen.",
+      "locationNote": "Narevaripalli Dispatch Shed",
+      "image": "images/orchard-packing.jpg",
+      "imageAlt": "Packer gently sorting golden mangoes into breathable corrugated farm cartons"
+    },
+    {
+      "id": "photo-blossom",
+      "title": "Water-Nurtured Panicles & Young Fruit",
+      "category": "Orchards",
+      "caption": "Adequate initial irrigation nourishes healthy flowering panicles without pesticide intervention.",
+      "locationNote": "Water-Managed Block · V Kota Belt",
+      "image": "images/orchard-blossom.jpg",
+      "imageAlt": "Mango tree branch filled with flowering blossoms and healthy developing fruit"
+    },
+    {
+      "id": "photo-banganapalli",
+      "title": "Fibreless Banganapalli (Safeda)",
+      "category": "Varieties",
+      "caption": "Smooth golden Safeda grown cleanly for family dining, supermarkets, and retail fruit counters.",
+      "locationNote": "Block A · Signature Selection",
+      "image": "images/mango-banganapalli.jpg",
+      "imageAlt": "Golden Banganapalli mangoes with sliced golden flesh on woven tray"
+    },
+    {
+      "id": "photo-himayat",
+      "title": "Heirloom Himayat (Imam Pasand)",
+      "category": "Varieties",
+      "caption": "Plump aromatic heirloom fruit cherished across hotels, restaurants, and connoisseur households.",
+      "locationNote": "Heritage Block · High Aroma",
+      "image": "images/mango-himayat.jpg",
+      "imageAlt": "Plump Himayat mangoes with saffron-gold half served on ceramic dish"
+    },
+    {
+      "id": "photo-alphonso",
+      "title": "Naturally Ripened Alphonso Crates",
+      "category": "Packing",
+      "caption": "Wooden & corrugated lots lined cleanly in dry straw ready for wholesale and export dispatches.",
+      "locationNote": "Natural Ripening Area",
+      "image": "images/mango-alphonso.jpg",
+      "imageAlt": "Golden Alphonso mangoes arranged carefully in straw inside wooden crate"
+    },
+    {
+      "id": "photo-neelam",
+      "title": "Late-Season Neelam Harvest Basket",
+      "category": "Harvest",
+      "caption": "Fragrant amber-gold Neelam harvested calmly in woven baskets beneath leafy shade.",
+      "locationNote": "Southern Row · Late Pick",
+      "image": "images/mango-neelam.jpg",
+      "imageAlt": "Golden Neelam mangoes arranged cleanly with green mango leaves in woven basket"
+    },
+    {
+      "id": "photo-rasalu",
+      "title": "Golden Juicy Andhra Rasalu",
+      "category": "Varieties",
+      "caption": "Naturally grown Rasalu bursting with aromatic golden nectar — a quintessential traditional favourite.",
+      "locationNote": "Legacy Block · Two-Generation Trees",
+      "image": "images/mango-rasalu.jpg",
+      "imageAlt": "Golden-yellow Rasalu mangoes with warm blush resting in woven cane tray"
+    },
+    {
+      "id": "photo-mallika",
+      "title": "Fibreless Saffron-Flesh Mallika",
+      "category": "Varieties",
+      "caption": "Long smooth golden Mallika prized for firm texture, honey aroma, and pan-India travel durability.",
+      "locationNote": "Gudur Red-Loam Grove",
+      "image": "images/mango-mallika.jpg",
+      "imageAlt": "Smooth elongated Mallika mangoes with freshly cut golden half on ceramic platter"
+    },
+    {
+      "id": "photo-chakkara-gutli",
+      "title": "Traditional Chakkara Gutli Selection",
+      "category": "Varieties",
+      "caption": "Plump pesticide-free Chakkara Gutli brimming with rich traditional cane-sugar sweetness.",
+      "locationNote": "Heirloom Orchard Section",
+      "image": "images/mango-chakkara-gutli.jpg",
+      "imageAlt": "Plump golden heirloom Chakkara Gutli mangoes arranged in woven bamboo basket"
+    }
+  ],
+  "videosHeading": "Orchard Showcase Reels",
+  "videosSubheading": "Visual glimpses across our 250-acre Gudur orchards — from dawn grove care to farm-to-home packing.",
+  "videos": [
+    {
+      "id": "vid-morning",
+      "title": "Morning Across 250 Acres in Narevaripalli",
+      "duration": "00:06",
+      "category": "Orchard Overview",
+      "description": "Sunbeams filtering through mature pesticide-free canopies grown across two family generations.",
+      "videoUrl": "videos/orchard-morning.mp4",
+      "posterUrl": "images/hero-orchard.jpg",
+      "highlights": [
+        "250-acre farmland",
+        "Zero pesticides",
+        "Narevaripalli, Gudur"
+      ]
+    },
+    {
+      "id": "vid-harvest",
+      "title": "Skilled Crew Harvesting Tradition",
+      "duration": "00:06",
+      "category": "Harvest Work",
+      "description": "Starting November, hundreds of trained agricultural workers pick and care for fruit gently by hand.",
+      "videoUrl": "videos/harvest-tradition.mp4",
+      "posterUrl": "images/orchard-harvest.jpg",
+      "highlights": [
+        "From November onward",
+        "Hundreds of workers",
+        "Handpicked care"
+      ]
+    },
+    {
+      "id": "vid-packing",
+      "title": "Zero-Middleman Dispatch Packing",
+      "duration": "00:06",
+      "category": "Pan-India Dispatch",
+      "description": "Sorted and cushioned cleanly in ventilated cartons (min. 8 kg) for direct delivery across India.",
+      "videoUrl": "videos/packing-craft.mp4",
+      "posterUrl": "images/orchard-packing.jpg",
+      "highlights": [
+        "Minimum 8 kg",
+        "Across India delivery",
+        "Direct farm pricing"
+      ]
+    }
+  ]
+}

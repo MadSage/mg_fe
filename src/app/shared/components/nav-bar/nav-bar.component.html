@@ -1,0 +1,20 @@
+<nav
+  [class.nav-horizontal]="orientation() === 'horizontal'"
+  [class.nav-vertical]="orientation() === 'vertical'"
+  [attr.aria-label]="ariaLabel()"
+>
+  @for (item of resolvedItems(); track item.path) {
+    <a
+      [routerLink]="item.path"
+      routerLinkActive="is-active"
+      [routerLinkActiveOptions]="{ exact: !!item.exact }"
+      class="nav-item"
+      (click)="navigate.emit()"
+    >
+      <span>{{ item.label }}</span>
+      @if (orientation() === 'vertical') {
+        <span class="nav-arrow" aria-hidden="true">→</span>
+      }
+    </a>
+  }
+</nav>

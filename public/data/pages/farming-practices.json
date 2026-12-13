@@ -1,0 +1,168 @@
+{
+  "metaTitle": "Farming Practices | SRS Mango Business",
+  "metaDescription": "Learn how SRS Mango Business grows pesticide-free mangoes across 250 acres — prioritizing adequate water supply, November harvest operations, and hundreds of skilled workers.",
+  "eyebrow": "Naturally Grown · Pesticide-Free",
+  "heading": "How We Cultivate Across 250 Acres",
+  "lead": "For over 50 years across two generations, we have balanced conventional seasonal discipline with natural pesticide-free care — prioritizing adequate water early on and mobilizing hundreds of workers from November onwards.",
+  "stepsHeading": "Six Stages of Traditional Orchard Care",
+  "stepsSubheading": "Dedicated water management, zero chemical pesticides, and experienced human hands at every stage.",
+  "steps": [
+    {
+      "stepNumber": "01",
+      "season": "Pre-Season Foundation",
+      "title": "Ensuring Adequate Orchard Water Supply",
+      "description": "Initially, we focus on ensuring reliable, adequate water supply across our 250 acres so root zones stay deeply hydrated prior to seasonal growth.",
+      "detail": "Healthy soil moisture lays the natural strength for vigorous foliage and balanced orchard yields.",
+      "image": "images/hero-orchard.jpg",
+      "imageAlt": "Wide hydrated mango orchard rows in Narevaripalli morning light"
+    },
+    {
+      "stepNumber": "02",
+      "season": "Natural Nutrition",
+      "title": "100% Pesticide-Free Tree Stewardship",
+      "description": "We do not use pesticides anywhere across our family farm, preserving beneficial pollinators and clean soil biology.",
+      "detail": "Natural orchard sanitation keeps fruit skin pure for direct household consumption.",
+      "image": "images/orchard-blossom.jpg",
+      "imageAlt": "Natural blossoms and young mangoes growing cleanly without pesticides"
+    },
+    {
+      "stepNumber": "03",
+      "season": "November Onwards",
+      "title": "Commencing Harvest Operations & Care",
+      "description": "Following our conventional orchard rhythm, harvest operations commence from November alongside intensive fruit-development tending.",
+      "detail": "Structured block scheduling spans early preparations through peak spring and summer picking.",
+      "image": "images/mango-banganapalli.jpg",
+      "imageAlt": "Cleanly grown mangoes cared for from early November operations through ripeness"
+    },
+    {
+      "stepNumber": "04",
+      "season": "Workforce Craft",
+      "title": "Mobilizing Hundreds of Skilled Farm Workers",
+      "description": "Hundreds of experienced local labourers participate across our 250 acres — hand-picking, inspecting stems, and cradling every fruit.",
+      "detail": "Careful manual harvesting avoids impact bruising and preserves long shelf life.",
+      "image": "images/orchard-harvest.jpg",
+      "imageAlt": "Skilled workers hand-harvesting mangoes with traditional bamboo poles"
+    },
+    {
+      "stepNumber": "05",
+      "season": "Natural Maturation",
+      "title": "Naturally Grown & Gentle Paddy-Straw Care",
+      "description": "Fruit matures patiently on the tree and ripens gently in breathable natural straw beds with rich flavour and aroma.",
+      "detail": "Every variety — from Alphonso and Himayat to Rasalu and Chakkara Gutli — develops authentic depth.",
+      "image": "images/mango-alphonso.jpg",
+      "imageAlt": "Golden mangoes resting gently in dry natural hay inside wooden crate"
+    },
+    {
+      "stepNumber": "06",
+      "season": "Direct Across India",
+      "title": "Zero-Middleman Grading & Dispatch (Min. 8 kg)",
+      "description": "Fruit moves straight from our packing shed into 8 kg+ home cartons, supermarket crates, hotel orders, and export lots.",
+      "detail": "Direct farm-to-home logistics cut out middlemen delays across India.",
+      "image": "images/orchard-packing.jpg",
+      "imageAlt": "Packed and graded mangoes cushioned cleanly inside ventilated boxes"
+    }
+  ],
+  "calendarHeading": "Seasonal Cultivation & Harvest Calendar (From November)",
+  "calendarSubheading": "Harvest operations kick off from November following initial water preparation and build through peak harvest across all 7 cultivars.",
+  "calendar": [
+    {
+      "variety": "Banganapalli (Safeda)",
+      "months": [
+        {
+          "month": "Nov – Jan",
+          "status": "early",
+          "label": "Ops & Fruit Set"
+        },
+        {
+          "month": "Feb – Apr",
+          "status": "peak",
+          "label": "Early & Peak"
+        },
+        {
+          "month": "May – Jun",
+          "status": "peak",
+          "label": "High Volume"
+        }
+      ],
+      "notes": "Cornerstone variety for families, retail shops, supermarkets, and pan-India dispatch."
+    },
+    {
+      "variety": "Alphonso & Mallika",
+      "months": [
+        {
+          "month": "Nov – Jan",
+          "status": "early",
+          "label": "Water & Prep"
+        },
+        {
+          "month": "Feb – Apr",
+          "status": "peak",
+          "label": "Prime Aroma"
+        },
+        {
+          "month": "May – Jun",
+          "status": "late",
+          "label": "Continued Pick"
+        }
+      ],
+      "notes": "Rich fibreless saffron cultivars suited to gourmet buyers, hospitality & export."
+    },
+    {
+      "variety": "Himayat, Rasalu & Chakkara Gutli",
+      "months": [
+        {
+          "month": "Nov – Jan",
+          "status": "early",
+          "label": "Grove Care"
+        },
+        {
+          "month": "Feb – Apr",
+          "status": "early",
+          "label": "Maturing"
+        },
+        {
+          "month": "May – Jun",
+          "status": "peak",
+          "label": "Peak Heirloom"
+        }
+      ],
+      "notes": "Celebrated aromatic and juicy Andhra heirlooms picked in peak batches."
+    },
+    {
+      "variety": "Neelam",
+      "months": [
+        {
+          "month": "Nov – Jan",
+          "status": "off",
+          "label": "Early Stage"
+        },
+        {
+          "month": "Feb – Apr",
+          "status": "early",
+          "label": "Sizing"
+        },
+        {
+          "month": "May – Jun",
+          "status": "peak",
+          "label": "Late Harvest"
+        }
+      ],
+      "notes": "Brings fragrant, sweet late-season supply through closing harvest weeks."
+    }
+  ],
+  "standardsHeading": "Our Natural Farming Commitments",
+  "standards": [
+    {
+      "title": "100% Pesticide-Free Commitment",
+      "description": "Zero pesticide sprays across 250 acres — protecting land health across generations and delivering honest food to your family."
+    },
+    {
+      "title": "No Middlemen — Direct Dispatch",
+      "description": "Deal directly with S. Fareed Baba’s orchard team via phone, WhatsApp, email, or this enquiry desk across all Indian markets."
+    },
+    {
+      "title": "Community & Water Stewardship",
+      "description": "Supporting hundreds of skilled agricultural labourers from November onward while prioritizing thoughtful initial water supply."
+    }
+  ]
+}

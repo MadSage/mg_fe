@@ -1,0 +1,126 @@
+{
+  "brand": {
+    "name": "SRS Mango Business",
+    "shortTitle": "SRS MANGOES",
+    "shortSubtitle": "Orchards to Your Home",
+    "sealMotto": "NATURALLY GROWN · DIRECT FARM TO HOME",
+    "tagline": "From Our Orchards to Your Home.",
+    "subTagline": "Over 50 years of naturally grown, pesticide-free family farming.",
+    "established": "Over 50 Years · 2 Generations",
+    "locationShort": "Narevaripalli, Gudur, Kothapeta, V Kota",
+    "demoDisclaimer": "SRS Mango Business — Pesticide-free mangoes delivered directly from our 250-acre farm across India.",
+    "palette": {
+      "forestGreen": "#174B2B",
+      "leafGreen": "#6D963F",
+      "mangoGold": "#F4C542",
+      "cream": "#FFF5DF"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "Home",
+        "path": "/",
+        "exact": true
+      },
+      {
+        "label": "About Us",
+        "path": "/about"
+      },
+      {
+        "label": "Our Mangoes",
+        "path": "/mangoes"
+      },
+      {
+        "label": "Our Orchards",
+        "path": "/orchards"
+      },
+      {
+        "label": "Farming Practices",
+        "path": "/farming-practices"
+      },
+      {
+        "label": "Bulk Orders",
+        "path": "/bulk-orders"
+      },
+      {
+        "label": "Contact Us",
+        "path": "/contact"
+      }
+    ],
+    "primaryCtaLabel": "Bulk Enquiry",
+    "primaryCtaPath": "/bulk-orders",
+    "whatsappCtaLabel": "WhatsApp"
+  },
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "openMenuLabel": "Open navigation menu",
+    "closeMenuLabel": "Close navigation menu",
+    "exploreMangoes": "Explore Our Mangoes",
+    "enquireOnWhatsapp": "Enquire on WhatsApp",
+    "requestBulkQuote": "Request Bulk Quote",
+    "readStory": "Read Our Farm Story",
+    "perKg": "/kg",
+    "boxSuffix": "8 kg minimum order",
+    "allFilter": "All",
+    "viewPhoto": "Inspect Photograph",
+    "closeModal": "Close",
+    "playVideo": "Watch Orchard Film",
+    "demoPricesNote": "Indicative seasonal reference rates (min. order 8 kg). Contact +91 73860 00050 for live harvest & pan-India delivery quotes.",
+    "demoContactsNote": "Direct grower contact — no middlemen between our orchards and your order.",
+    "demoBrandBadge": "Direct Farm-to-Home · Zero Middlemen",
+    "submittedBadge": "Saved to Enquiry Board",
+    "backToHome": "Back to Home"
+  },
+  "stats": [
+    {
+      "id": "acres",
+      "target": 250,
+      "suffix": "+",
+      "label": "Acres of farmland",
+      "detail": "Natural groves in Narevaripalli, Gudur"
+    },
+    {
+      "id": "experience",
+      "target": 50,
+      "suffix": "+",
+      "label": "Years in business",
+      "detail": "Family orchard run across 2 generations"
+    },
+    {
+      "id": "varieties",
+      "target": 7,
+      "suffix": "",
+      "label": "Mango varieties",
+      "detail": "Banganapalli, Himayat, Alphonso, Neelam, Rasalu, Mallika & Chakkara Gutli"
+    },
+    {
+      "id": "moq",
+      "target": 8,
+      "suffix": " kg",
+      "label": "Minimum order",
+      "detail": "Direct delivery across India & export supply"
+    }
+  ],
+  "contactDetails": {
+    "phone": "+91 73860 00050",
+    "phoneHref": "tel:+917386000050",
+    "whatsapp": "+91 73860 00050",
+    "whatsappDigits": "917386000050",
+    "email": "shaikfareed65@gmail.com",
+    "proprietor": "S. Fareed Baba",
+    "deliveryCoverage": "Across India · Min. 8 kg",
+    "address": "Narevaripalli, Gudur, Kothapeta, V Kota",
+    "fullAddress": "Narevaripalli, Gudur Mandal, Kothapeta, V Kota, Andhra Pradesh",
+    "workingHours": "Open Daily · Direct Orchard Support",
+    "placeholderNote": "Direct contact — Speak straight with proprietor S. Fareed Baba"
+  },
+  "footer": {
+    "summary": "Two generations and 50+ years of naturally grown, pesticide-free mangoes across 250 acres in Narevaripalli, Gudur, Kothapeta, V Kota. Direct farm-to-home delivery across India.",
+    "quickLinksTitle": "Explore Farm",
+    "varietiesTitle": "7 Varieties",
+    "contactTitle": "Direct Grower Desk",
+    "demoNotice": "Minimum order 8 kg · Direct farm to home across India with zero middlemen.",
+    "copyright": "© SRS Mango Business · S. Fareed Baba · Narevaripalli, Gudur"
+  }
+}

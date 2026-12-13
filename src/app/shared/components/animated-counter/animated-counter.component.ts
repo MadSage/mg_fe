@@ -11,11 +11,13 @@ import {
   input,
   signal,
 } from '@angular/core';
+import { formatInNumber } from '@core';
 
 @Component({
   selector: 'app-animated-counter',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `<span>{{ formattedValue() }}{{ suffix() }}</span>`,
+  templateUrl: './animated-counter.component.html',
+  styleUrl: './animated-counter.component.css',
 })
 export class AnimatedCounterComponent implements OnInit, OnDestroy {
   private readonly platformId = inject(PLATFORM_ID);
@@ -26,9 +28,7 @@ export class AnimatedCounterComponent implements OnInit, OnDestroy {
   readonly durationMs = input<number>(1200);
 
   private readonly displayValue = signal<number>(0);
-  readonly formattedValue = computed(() =>
-    this.displayValue().toLocaleString('en-IN'),
-  );
+  readonly formattedValue = computed(() => formatInNumber(this.displayValue()));
 
   private observer: IntersectionObserver | null = null;
   private animationFrameId: number | null = null;

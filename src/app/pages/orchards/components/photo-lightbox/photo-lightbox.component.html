@@ -1,0 +1,26 @@
+@if (photo(); as item) {
+  <div
+    class="lightbox-backdrop"
+    role="dialog"
+    aria-modal="true"
+    [attr.aria-label]="item.title"
+    (click)="close.emit()"
+  >
+    <div class="lightbox-dialog card-surface" (click)="$event.stopPropagation()">
+      <button
+        type="button"
+        class="lightbox-close"
+        [attr.aria-label]="closeLabel()"
+        (click)="close.emit()"
+      >
+        ✕
+      </button>
+      <img [src]="item.image" [alt]="item.imageAlt" />
+      <div class="lightbox-caption">
+        <span class="loc-note">{{ item.category }} · {{ item.locationNote }}</span>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.caption }}</p>
+      </div>
+    </div>
+  </div>
+}
