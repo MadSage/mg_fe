@@ -24,10 +24,6 @@
         "exact": true
       },
       {
-        "label": "About Us",
-        "path": "/about"
-      },
-      {
         "label": "Our Mangoes",
         "path": "/mangoes"
       },

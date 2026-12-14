@@ -37,6 +37,13 @@ describe('Shared Navigation Components', () => {
     headerFixture.detectChanges();
     expect(headerFixture.componentInstance.menuOpen()).toBe(false);
     expect(headerFixture.nativeElement.querySelector('.mobile-drawer')).toBeFalsy();
+
+    expect(headerFixture.componentInstance.scrolled()).toBe(false);
+    Object.defineProperty(window, 'scrollY', { value: 120, configurable: true });
+    window.dispatchEvent(new Event('scroll'));
+    headerFixture.detectChanges();
+    expect(headerFixture.componentInstance.scrolled()).toBe(true);
+    expect(headerFixture.nativeElement.querySelector('.site-header.scrolled')).toBeTruthy();
   });
 
   it('should emit selected option from FilterPillsComponent', async () => {
