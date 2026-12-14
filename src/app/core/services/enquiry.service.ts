@@ -63,7 +63,7 @@ export class EnquiryService {
       quantityKg,
       quantityDisplay: `${formatInNumber(quantityKg)} kg`,
       buyerType: input.buyerType,
-      phone: input.phone.trim() || this.contentService.content().contactDetails.phone,
+      phone: input.phone.trim() || 'Not provided',
       city: input.city.trim() || 'Andhra Pradesh',
       notes: input.notes.trim(),
       status: 'New',

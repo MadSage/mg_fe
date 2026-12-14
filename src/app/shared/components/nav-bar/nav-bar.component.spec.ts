@@ -1,5 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { SiteContentService } from '@core';
 import { FilterPillsComponent, NavBarComponent, SiteHeaderComponent } from '@shared';
 import { routes } from '../../../app.routes';
 
@@ -21,8 +22,9 @@ describe('Shared Navigation Components', () => {
       emitted = true;
     });
 
+    const expectedCount = TestBed.inject(SiteContentService).navigation().items.length;
     const links = navFixture.nativeElement.querySelectorAll('a.nav-item');
-    expect(links.length).toBe(7);
+    expect(links.length).toBe(expectedCount);
     (links[0] as HTMLAnchorElement).click();
     expect(emitted).toBe(true);
 

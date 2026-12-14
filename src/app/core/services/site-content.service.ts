@@ -3,6 +3,7 @@ import { Injectable, PLATFORM_ID, computed, inject, signal } from '@angular/core
 import { Meta, Title } from '@angular/platform-browser';
 import aboutJson from '@data/pages/about.json';
 import bulkOrdersJson from '@data/pages/bulk-orders.json';
+import communicationLinksJson from '@data/communication-links.json';
 import contactJson from '@data/pages/contact.json';
 import farmingPracticesJson from '@data/pages/farming-practices.json';
 import homeJson from '@data/pages/home.json';
@@ -13,6 +14,7 @@ import varietiesJson from '@data/varieties.json';
 import {
   AboutPageContent,
   BulkOrdersPageContent,
+  ContactDetails,
   ContactPageContent,
   FarmingPracticesPageContent,
   HomePageContent,
@@ -25,6 +27,7 @@ import {
 
 const RUNTIME_DATA_FILES = [
   'data/site.json',
+  'data/communication-links.json',
   'data/varieties.json',
   'data/pages/home.json',
   'data/pages/about.json',
@@ -37,6 +40,7 @@ const RUNTIME_DATA_FILES = [
 
 function composeSiteContent(
   shared: SiteSharedContent,
+  contactDetails: ContactDetails,
   varieties: MangoVariety[],
   home: HomePageContent,
   about: AboutPageContent,
@@ -48,6 +52,7 @@ function composeSiteContent(
 ): SiteContent {
   return {
     ...shared,
+    contactDetails,
     varieties,
     home,
     about,
@@ -61,6 +66,7 @@ function composeSiteContent(
 
 const DEFAULT_SITE_CONTENT = composeSiteContent(
   siteJson as SiteSharedContent,
+  communicationLinksJson as ContactDetails,
   varietiesJson as MangoVariety[],
   homeJson as HomePageContent,
   aboutJson as AboutPageContent,
@@ -122,6 +128,7 @@ export class SiteContentService {
 
       const [
         shared,
+        contactDetails,
         varieties,
         home,
         about,
@@ -132,10 +139,11 @@ export class SiteContentService {
         contact,
       ] = results;
 
-      if (shared?.brand?.name && Array.isArray(varieties)) {
+      if (shared?.brand?.name && contactDetails?.phoneHref && Array.isArray(varieties)) {
         this.content.set(
           composeSiteContent(
             shared as SiteSharedContent,
+            contactDetails as ContactDetails,
             varieties as MangoVariety[],
             home as HomePageContent,
             about as AboutPageContent,

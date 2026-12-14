@@ -66,10 +66,13 @@ export interface ContactDetails {
   whatsapp: string;
   whatsappDigits: string;
   email: string;
+  emailHref?: string;
   proprietor?: string;
   deliveryCoverage?: string;
   instagram?: string;
   instagramUrl?: string;
+  facebookUrl?: string;
+  telegramUrl?: string;
   address: string;
   fullAddress: string;
   workingHours: string;
@@ -81,6 +84,7 @@ export interface FooterContent {
   quickLinksTitle: string;
   varietiesTitle: string;
   contactTitle: string;
+  socialTitle?: string;
   demoNotice: string;
   copyright: string;
 }
@@ -91,6 +95,5 @@ export interface SiteSharedContent {
   navigation: NavigationConfig;
   ui: UiStrings;
   stats: FarmStat[];
-  contactDetails: ContactDetails;
   footer: FooterContent;
 }

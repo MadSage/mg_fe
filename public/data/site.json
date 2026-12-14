@@ -62,7 +62,7 @@
     "viewPhoto": "Inspect Photograph",
     "closeModal": "Close",
     "playVideo": "Watch Orchard Film",
-    "demoPricesNote": "Indicative seasonal reference rates (min. order 8 kg). Contact +91 73860 00050 for live harvest & pan-India delivery quotes.",
+    "demoPricesNote": "Indicative seasonal reference rates (min. order 8 kg). Message on WhatsApp or use the enquiry desk for live harvest & pan-India delivery quotes.",
     "demoContactsNote": "Direct grower contact — no middlemen between our orchards and your order.",
     "demoBrandBadge": "Direct Farm-to-Home · Zero Middlemen",
     "submittedBadge": "Saved to Enquiry Board",
@@ -98,24 +98,12 @@
       "detail": "Direct delivery across India & export supply"
     }
   ],
-  "contactDetails": {
-    "phone": "+91 73860 00050",
-    "phoneHref": "tel:+917386000050",
-    "whatsapp": "+91 73860 00050",
-    "whatsappDigits": "917386000050",
-    "email": "shaikfareed65@gmail.com",
-    "proprietor": "S. Fareed Baba",
-    "deliveryCoverage": "Across India · Min. 8 kg",
-    "address": "Narevaripalli, Gudur, Kothapeta, V Kota",
-    "fullAddress": "Narevaripalli, Gudur Mandal, Kothapeta, V Kota, Andhra Pradesh",
-    "workingHours": "Open Daily · Direct Orchard Support",
-    "placeholderNote": "Direct contact — Speak straight with proprietor S. Fareed Baba"
-  },
   "footer": {
     "summary": "Two generations and 50+ years of naturally grown, pesticide-free mangoes across 250 acres in Narevaripalli, Gudur, Kothapeta, V Kota. Direct farm-to-home delivery across India.",
     "quickLinksTitle": "Explore Farm",
     "varietiesTitle": "7 Varieties",
     "contactTitle": "Direct Grower Desk",
+    "socialTitle": "Connect With Us",
     "demoNotice": "Minimum order 8 kg · Direct farm to home across India with zero middlemen.",
     "copyright": "© SRS Mango Business · S. Fareed Baba · Narevaripalli, Gudur"
   }

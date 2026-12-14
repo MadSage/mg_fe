@@ -24,5 +24,15 @@ describe('App Shell', () => {
     expect(compiled.textContent).toContain('Our Mangoes');
     expect(compiled.textContent).toContain('Bulk Orders');
     expect(compiled.textContent).toContain(content.contactDetails.email);
+    expect(compiled.textContent).not.toContain('73860');
+    expect(compiled.textContent).not.toContain('shaikfareed65');
+    expect(compiled.querySelector('a[href^="tel:"]')).toBeTruthy();
+    expect(compiled.querySelector('a[href*="wa.me"]')).toBeTruthy();
+    expect(compiled.querySelector('a[href^="mailto:"]')).toBeTruthy();
+    expect(compiled.querySelector('.social-icons a[data-channel="mail"]')).toBeTruthy();
+    expect(compiled.querySelector('.social-icons a[data-channel="whatsapp"]')).toBeTruthy();
+    expect(compiled.querySelector('.social-icons a[data-channel="instagram"]')).toBeTruthy();
+    expect(compiled.querySelector('.social-icons a[data-channel="facebook"]')).toBeTruthy();
+    expect(compiled.querySelector('.social-icons a[data-channel="telegram"]')).toBeTruthy();
   });
 });

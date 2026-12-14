@@ -5,7 +5,7 @@ import { FarmingPracticesPageContent } from './pages/farming-practices.model';
 import { HomePageContent } from './pages/home.model';
 import { MangoesPageContent } from './pages/mangoes.model';
 import { OrchardsPageContent } from './pages/orchards.model';
-import { SiteSharedContent } from './site.model';
+import { ContactDetails, SiteSharedContent } from './site.model';
 import { MangoVariety } from './variety.model';
 
 export * from './enquiry.model';
@@ -20,6 +20,7 @@ export * from './site.model';
 export * from './variety.model';
 
 export interface SiteContent extends SiteSharedContent {
+  contactDetails: ContactDetails;
   varieties: MangoVariety[];
   home: HomePageContent;
   about: AboutPageContent;

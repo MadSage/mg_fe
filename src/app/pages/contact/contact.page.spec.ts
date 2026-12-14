@@ -18,8 +18,14 @@ describe('ContactPage', () => {
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
 
-    expect(compiled.textContent).toContain('+91 73860 00050');
-    expect(compiled.textContent).toContain('shaikfareed65@gmail.com');
+    expect(compiled.textContent).not.toContain('73860');
+    expect(compiled.textContent).not.toContain('shaikfareed65');
+    expect(compiled.textContent).toContain('Call Orchard Desk');
+    expect(compiled.textContent).toContain('Chat on WhatsApp');
+    expect(compiled.textContent).toContain('Email Orchard Desk');
+    expect(compiled.querySelector('a[href^="tel:"]')).toBeTruthy();
+    expect(compiled.querySelector('a[href*="wa.me"]')).toBeTruthy();
+    expect(compiled.querySelector('a[href^="mailto:"]')).toBeTruthy();
     expect(compiled.textContent).toContain('S. Fareed Baba');
     expect(compiled.textContent).toContain('Across India · Min. 8 kg');
 
@@ -28,7 +34,7 @@ describe('ContactPage', () => {
 
     formComp.contactForm.patchValue({
       name: 'Meera',
-      contact: '+91 73860 12345',
+      contact: 'meera@example.com',
       subject: 'Gift Boxes',
       message: 'Need two 8 kg Banganapalli boxes',
     });

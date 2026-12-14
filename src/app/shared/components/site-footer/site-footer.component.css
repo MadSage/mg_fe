@@ -42,6 +42,76 @@
   max-width: 38ch;
 }
 
+.footer-social {
+  margin-top: 1.35rem;
+}
+
+.social-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-muted);
+  margin-bottom: 0.72rem;
+}
+
+.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.social-icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--border-warm);
+  background-color: var(--surface-white);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform var(--transition-base),
+    background-color var(--transition-base),
+    border-color var(--transition-base),
+    color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.social-icon-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.social-icon-btn[data-channel='mail']:hover,
+.social-icon-btn[data-channel='instagram']:hover {
+  background-color: var(--mango-orange-soft);
+  border-color: rgba(200, 66, 8, 0.35);
+  color: var(--mango-orange-text);
+}
+
+.social-icon-btn[data-channel='whatsapp']:hover {
+  background-color: var(--leaf-green-soft);
+  border-color: rgba(46, 125, 50, 0.35);
+  color: var(--leaf-green);
+}
+
+.social-icon-btn[data-channel='facebook']:hover {
+  background-color: #eff6ff;
+  border-color: rgba(29, 78, 216, 0.3);
+  color: #1d4ed8;
+}
+
+.social-icon-btn[data-channel='telegram']:hover {
+  background-color: #f0f9ff;
+  border-color: rgba(3, 105, 161, 0.3);
+  color: #0369a1;
+}
+
 .footer-col h4 {
   color: var(--ink-muted);
   font-family: var(--font-sans);
@@ -116,6 +186,12 @@
   text-decoration: underline;
 }
 
+.contact-list a.contact-action-link {
+  color: var(--mango-orange-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-bottom {
   border-top: 1px solid var(--border-warm);
   padding-block: 1.35rem;
@@ -175,5 +251,10 @@
   .footer-bottom {
     padding-block: 1.1rem max(1.35rem, env(safe-area-inset-bottom));
     gap: 0.45rem 0.75rem;
+  }
+
+  .social-icon-btn {
+    width: 44px;
+    height: 44px;
   }
 }

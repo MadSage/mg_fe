@@ -20,5 +20,16 @@ export class SiteFooterComponent {
   readonly contact = this.contentService.contactDetails;
   readonly contactLabels = computed(() => this.contentService.content().contact.cardLabels);
   readonly footer = this.contentService.footer;
+
+  readonly emailHref = computed(
+    () => this.contact().emailHref || `mailto:${this.contact().email}`,
+  );
   readonly whatsappUrl = computed(() => this.contentService.buildWhatsappUrl());
+  readonly instagramUrl = computed(
+    () => this.contact().instagramUrl || 'https://www.instagram.com/',
+  );
+  readonly facebookUrl = computed(
+    () => this.contact().facebookUrl || 'https://www.facebook.com/',
+  );
+  readonly telegramUrl = computed(() => this.contact().telegramUrl || 'https://t.me/');
 }

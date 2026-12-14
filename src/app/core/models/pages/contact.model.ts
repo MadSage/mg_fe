@@ -15,7 +15,9 @@ export interface ContactPageContent {
     address: string;
     workingHours: string;
   };
+  phoneCardCta?: string;
   whatsappCardCta: string;
+  emailCardCta?: string;
   form: {
     heading: string;
     subheading: string;

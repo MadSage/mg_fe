@@ -19,7 +19,12 @@
     <div class="contact-cards-grid">
       <div class="contact-card card-surface">
         <span class="card-label">{{ labels().phone }}</span>
-        <a [href]="details().phoneHref" class="card-value">{{ details().phone }}</a>
+        <a [href]="details().phoneHref" class="card-value contact-link">
+          {{ details().phone }}
+        </a>
+        <a [href]="details().phoneHref" class="btn btn-outline btn-sm wa-btn">
+          {{ contactPage().phoneCardCta || details().phone }}
+        </a>
       </div>
 
       <div class="contact-card card-surface highlight-wa">
@@ -28,7 +33,7 @@
           [href]="whatsappUrl()"
           target="_blank"
           rel="noopener noreferrer"
-          class="card-value"
+          class="card-value contact-link"
         >
           {{ details().whatsapp }}
         </a>
@@ -44,7 +49,18 @@
 
       <div class="contact-card card-surface">
         <span class="card-label">{{ labels().email }}</span>
-        <a [href]="'mailto:' + details().email" class="card-value">{{ details().email }}</a>
+        <a
+          [href]="details().emailHref || ('mailto:' + details().email)"
+          class="card-value contact-link"
+        >
+          {{ details().email }}
+        </a>
+        <a
+          [href]="details().emailHref || ('mailto:' + details().email)"
+          class="btn btn-outline btn-sm wa-btn"
+        >
+          {{ contactPage().emailCardCta || details().email }}
+        </a>
       </div>
 
       @if (details().instagram && details().instagramUrl) {

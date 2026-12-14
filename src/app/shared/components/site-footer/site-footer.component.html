@@ -10,6 +10,83 @@
         </div>
       </div>
       <p class="footer-summary">{{ footer().summary }}</p>
+
+      <div class="footer-social">
+        <span class="social-label">{{ footer().socialTitle || 'Connect With Us' }}</span>
+        <div class="social-icons" role="group" aria-label="Direct & social media links">
+          <a
+            [href]="emailHref()"
+            class="social-icon-btn"
+            data-channel="mail"
+            aria-label="Mail Orchard Desk"
+            title="Mail"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2.5" />
+              <path d="m4 7 8 6 8-6" />
+            </svg>
+          </a>
+
+          <a
+            [href]="whatsappUrl()"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn"
+            data-channel="whatsapp"
+            aria-label="WhatsApp Chat"
+            title="WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.5-5.2A8.5 8.5 0 1 1 21 11.5Z" />
+              <path d="M9.5 9.2c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.6c-.1.1-.1.3 0 .5.4.7 1.1 1.4 1.8 1.8.2.1.4.1.5 0l.6-.4c.2-.1.4-.1.6 0l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.5.7-.6.3-1.9.4-3.7-.4-1.8-.8-3.4-2.4-4.2-4.2-.8-1.8-.7-3.1-.4-3.7Z" />
+            </svg>
+          </a>
+
+          <a
+            [href]="instagramUrl()"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn"
+            data-channel="instagram"
+            aria-label="Instagram"
+            title="Instagram"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+
+          <a
+            [href]="facebookUrl()"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn"
+            data-channel="facebook"
+            aria-label="Facebook"
+            title="Facebook"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3Z" />
+            </svg>
+          </a>
+
+          <a
+            [href]="telegramUrl()"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn"
+            data-channel="telegram"
+            aria-label="Telegram"
+            title="Telegram"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m21 5-3.2 15.2c-.2 1-.8 1.2-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9L17.3 7c.4-.3-.1-.5-.6-.2L6 13.5l-4.7-1.5c-1-.3-1-.9.2-1.4L19.8 3.6c.8-.3 1.5.2 1.2 1.4Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
     </div>
 
     <div class="footer-col">
@@ -42,19 +119,33 @@
       <dl class="contact-list">
         <div>
           <dt>{{ contactLabels().phone }}</dt>
-          <dd><a [href]="contact().phoneHref">{{ contact().phone }}</a></dd>
+          <dd>
+            <a [href]="contact().phoneHref" class="contact-action-link">{{ contact().phone }} ↗</a>
+          </dd>
         </div>
         <div>
           <dt>{{ contactLabels().whatsapp }}</dt>
           <dd>
-            <a [href]="whatsappUrl()" target="_blank" rel="noopener noreferrer">
-              {{ contact().whatsapp }}
+            <a
+              [href]="whatsappUrl()"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-action-link"
+            >
+              {{ contact().whatsapp }} ↗
             </a>
           </dd>
         </div>
         <div>
           <dt>{{ contactLabels().email }}</dt>
-          <dd><a [href]="'mailto:' + contact().email">{{ contact().email }}</a></dd>
+          <dd>
+            <a
+              [href]="contact().emailHref || ('mailto:' + contact().email)"
+              class="contact-action-link"
+            >
+              {{ contact().email }} ↗
+            </a>
+          </dd>
         </div>
         @if (contact().proprietor) {
           <div>
